@@ -3,13 +3,16 @@
    Dials: DESIGN_VARIANCE 7 / MOTION_INTENSITY 5 / VISUAL_DENSITY 4.
    Shape lock: blocks 22px, inner cells and inputs 14px, buttons and chips full pill.
    Z scale: nav 20, skip link 40, grain 30. */
+@font-face{font-family:"Geist";src:url(fonts/geist-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url(fonts/geist-mono-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Vazirmatn";src:url(fonts/vazirmatn-arabic-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE80-FEFC}
 :root{
-  --bg:#f2f3f5; --surface:#fbfbfc; --ink:#0f1218; --ink-2:#4a515e; --ink-3:#6f7684;
+  --bg:#f2f3f5; --surface:#fbfbfc; --ink:#0f1218; --ink-2:#4a515e; --ink-3:#636a78;
   --line:#dde1e7; --accent:#2b48d6; --accent-soft:#e3e8fb; --block:#2b48d6; --block-deep:#1c2f9e; --block-ink:#f4f6ff; --block-ink-2:#c9d2fb;
   --ok:#11795a; --bad:#bf3b26; --dot:#cdd2da; --shadow:rgba(31,45,110,.10);
-  --f-sans:"Geist",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-sans:"Geist","Vazirmatn",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  --f-fa:"Vazirmatn",Tahoma,system-ui,sans-serif;
+  --f-fa:"Vazirmatn","Geist",Tahoma,system-ui,sans-serif;
   --r-lg:22px; --r-md:14px; --max:1240px;
   --gut:clamp(16px,4vw,48px);
   --ease:cubic-bezier(.16,1,.3,1);
@@ -28,8 +31,6 @@
 html{scroll-behavior:smooth;scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 html[lang="fa"] body{font-family:var(--f-fa);font-size:16.5px;line-height:1.95}
-html:not([lang="fa"]) [data-lang="fa"]{display:none!important}
-html[lang="fa"] [data-lang="en"]{display:none!important}
 body::after{content:"";position:fixed;inset:0;z-index:30;pointer-events:none;opacity:.05;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 a{color:inherit}
@@ -417,3 +418,49 @@ html[lang="fa"] .now-card h3{line-height:1.55}
 @media (max-width:480px){.fix dl{grid-template-columns:1fr}.fix dt{padding-top:6px}}
 .inuse{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:500;color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,transparent);padding:4px 12px;border-radius:999px;margin-bottom:18px}
 .inuse::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+
+/* ---------- language link, contact, summaries ---------- */
+.langlink{font-size:13.5px;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 14px;white-space:nowrap;flex:none;line-height:1.5}
+.langlink:lang(fa){font-family:var(--f-fa)}
+.langlink:lang(en){font-family:var(--f-sans)}
+.langlink:hover{border-color:var(--ink-3)}
+html[lang="fa"] .title-pill{direction:rtl;font-family:var(--f-fa)}
+html[lang="fa"] .math{direction:rtl;text-align:right;font-family:var(--f-fa)}
+.out bdi{font-variant-numeric:tabular-nums}
+.ba{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(20px,2.6vw,28px);box-shadow:0 30px 60px -30px var(--shadow);min-width:0}
+.ba-title{font-size:17px;font-weight:600;line-height:1.4}
+.ba ul{list-style:none;margin:10px 0 0;padding:0}
+.ba li{display:grid;gap:4px;padding:14px 0;border-top:1px solid var(--line)}
+.ba li:first-child{border-top:0}.ba li:last-child{padding-bottom:0}
+.ba .was{font-size:14.5px;color:var(--ink-3)}
+.ba .now{display:flex;gap:8px;font-weight:500;font-size:16px;line-height:1.5}
+.ba .now svg{color:var(--ok);margin-top:.22em}
+.demo-video{width:100%;border-radius:var(--r-lg);border:1px solid var(--line);display:block;background:var(--surface);max-height:640px}
+.svc{display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(28px,4vw,44px)}
+.svc div{border:1px solid var(--line);background:var(--surface);border-radius:var(--r-md);padding:20px}
+.svc h3{margin:0 0 8px;font-size:18px;line-height:1.35}
+.svc p{color:var(--ink-2);font-size:15.5px}
+@media (max-width:1000px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.svc{grid-template-columns:1fr}}
+.steps{counter-reset:s;list-style:none;margin:clamp(28px,4vw,44px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.steps li{counter-increment:s;border-top:2px solid var(--ink);padding-top:16px}
+.steps li::before{content:counter(s);font-weight:600;color:var(--accent)}
+html[lang="fa"] .steps li::before{content:counter(s,persian)}
+.steps h3{font-size:18px;line-height:1.4;margin:4px 0 6px}
+.steps p{color:var(--ink-2);font-size:15.5px}
+@media (max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+.tldr{padding-bottom:clamp(36px,5vw,56px)}
+.tldr .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.tldr h2{font-size:15px;letter-spacing:0;color:var(--accent);margin-bottom:6px}
+.tldr p{font-size:16.5px;line-height:1.6}
+html[lang="fa"] .tldr p{line-height:1.9}
+@media (max-width:760px){.tldr .wrap{grid-template-columns:1fr}}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:clamp(28px,4vw,44px)}
+.shots figure{margin:0}
+.shots img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:var(--r-md)}
+.shots figcaption{margin-top:10px;font-size:14.5px;color:var(--ink-2)}
+@media (min-width:821px){.fixes{grid-template-columns:repeat(3,minmax(0,1fr))}.fix dl{grid-template-columns:1fr}}
+@media (max-width:480px){.top .wrap{gap:8px}.links a{padding:6px 6px;font-size:13px}.langlink{padding:5px 10px;font-size:12.5px}.brand{font-size:14.5px;gap:7px}}
+@media (max-width:480px){.mail{padding-inline-start:14px}html[dir="rtl"] .mail{padding-inline-start:14px}.mail a{font-size:13px;white-space:nowrap}.mail button{padding:8px 11px;margin-inline-start:6px}}
+html[lang="fa"] .cell .big{direction:rtl}

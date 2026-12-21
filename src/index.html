@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="{{en|fa}}" dir="{{ltr|rtl}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{Python automation for portals without an API · Hadi Montazeran|اتوماسیون فرایندهای اداری و حقوقی با Python · هادی منتظران}}</title>
+<meta name="description" content="{{Hadi Montazeran builds bots and browser automation for office and legal processes on portals that have no API. See two systems in daily use.|هادی منتظران؛ ساخت ربات و اتوماسیون مرورگر برای فرایندهای اداری و حقوقی روی سامانه‌هایی که API ندارند. دو سامانه‌ی در حال استفاده را ببینید.}}">
+<!-- seo -->
+<link rel="icon" href="@assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="@assets/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main"><span data-lang="en">Skip to content</span><span data-lang="fa">رفتن به محتوا</span></a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><i aria-hidden="true"></i><span class="full"><span data-lang="en">Hadi Montazeran</span><span data-lang="fa">هادی منتظران</span></span><span class="short"><span data-lang="en">Hadi M.</span><span data-lang="fa">منتظران</span></span></a>
+    <nav class="links" aria-label="{{Main|منوی اصلی}}">
+      <a href="index.html#work"><span data-lang="en">Projects</span><span data-lang="fa">پروژه‌ها</span></a>
+      <a href="about.html"><span data-lang="en">About</span><span data-lang="fa">درباره</span></a>
+      <a href="#contact"><span data-lang="en">Contact</span><span data-lang="fa">تماس</span></a>
+    </nav>
+    <a class="langlink" id="langlink" href="@other" hreflang="{{fa|en}}" lang="{{fa|en}}">{{فارسی|English}}</a>
+  </div>
+</header>
+<div id="sentinel" style="position:absolute;top:0;height:8px;width:1px" aria-hidden="true"></div>
+<main id="main">
+<section class="hero" id="intro">
+  <div class="wrap">
+    <div>
+      <div class="role rise">
+        <strong><span data-lang="en">Hadi Montazeran</span><span data-lang="fa">هادی منتظران</span></strong>
+        <span class="title-pill"><span data-lang="en">Automation developer · Python and Playwright</span><span data-lang="fa">توسعه‌دهنده‌ی اتوماسیون · Python و Playwright</span></span>
+      </div>
+      <h1 class="rise d1"><span data-lang="en">Tell me the process. I'll build the system that runs it.</span><span data-lang="fa">فرایندتان را بگویید، سامانه‌اش را من می‌سازم.</span></h1>
+      <p class="lead rise d2"><span data-lang="en">I automate office and legal processes on portals that have no API: forms, uploads, payments and reports. You get a tested system that keeps running, built by someone who did this work by hand for years.</span><span data-lang="fa">فرایندهای اداری و حقوقی را روی سامانه‌هایی که API ندارند خودکار می‌کنم: فرم، بارگذاری مدارک، پرداخت و گزارش. نتیجه سامانه‌ای تست‌شده و پایدار است، ساخته‌ی کسی که سال‌ها همین کار را دستی انجام داده.</span></p>
+      <div class="cta rise d3">
+        <a class="btn btn-primary" href="#work"><span data-lang="en">View projects</span><span data-lang="fa">مشاهده‌ی پروژه‌ها</span><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
+        <a class="btn btn-quiet" href="#contact"><span data-lang="en">Discuss your process</span><span data-lang="fa">درباره‌ی فرایندتان بگویید</span></a>
+      </div>
+    </div>
+
+    <!-- demo-video -->
+    <div class="ba rise d4">
+      <p class="ba-title"><span data-lang="en">Court filing, before and after</span><span data-lang="fa">ثبت پرونده‌ی قضایی، قبل و بعد</span></p>
+      <ul>
+        <li><span class="was"><span data-lang="en">Dozens of forms and popups, filled in by hand</span><span data-lang="fa">ده‌ها فرم و پاپ‌آپ که دستی پر می‌شود</span></span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span><span data-lang="en">The bot fills in the portal and returns the tracking code</span><span data-lang="fa">ربات درگاه را پر می‌کند و کد رهگیری را برمی‌گرداند</span></span></span></li>
+        <li><span class="was"><span data-lang="en">A typo in an ID shows up at the last step</span><span data-lang="fa">اشتباه در کد ملی در مرحله‌ی آخر معلوم می‌شود</span></span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span><span data-lang="en">IDs are checked as they are typed</span><span data-lang="fa">کد ملی همان لحظه‌ی تایپ بررسی می‌شود</span></span></span></li>
+        <li><span class="was"><span data-lang="en">One case at a time</span><span data-lang="fa">پرونده‌به‌پرونده</span></span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span><span data-lang="en">Dozens of cases from one spreadsheet</span><span data-lang="fa">ده‌ها پرونده از یک فایل اکسل</span></span></span></li>
+        <li><span class="was"><span data-lang="en">The client visits an office</span><span data-lang="fa">مراجعه‌ی حضوری مشتری</span></span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span><span data-lang="en">The client files from a phone</span><span data-lang="fa">ثبت پرونده با گوشی</span></span></span></li>
+      </ul>
+    </div>
+    <!-- /demo-video -->
+  </div>
+</section>
+
+<section class="sec" id="work" style="padding-top:clamp(24px,4vw,48px)">
+  <div class="wrap">
+    <div class="work-head">
+      <h2 class="h2"><span data-lang="en">Selected projects</span><span data-lang="fa">پروژه‌های منتخب</span></h2>
+      <p class="lead"><span data-lang="en">Two production systems in daily use. Each one replaces hours of manual work on web portals that have no API.</span><span data-lang="fa">دو سامانه‌ی در حال استفاده‌ی روزانه. هر کدام ساعت‌ها کار دستی روی پرتال‌هایی را حذف می‌کند که API ندارند.</span></p>
+    </div>
+
+    <div class="projects">
+      <a class="pcard reveal" href="projects/judicial-efiling.html">
+        <div class="cover flow" aria-hidden="true">
+          <ol>
+            <li><b>01</b><span><span data-lang="en">Client message</span><span data-lang="fa">پیام مشتری</span></span><i></i></li>
+            <li><b>02</b><span><span data-lang="en">ID and data checks</span><span data-lang="fa">بررسی کد ملی و داده‌ها</span></span><i></i></li>
+            <li><b>03</b><span><span data-lang="en">Payment in chat</span><span data-lang="fa">پرداخت داخل چت</span></span><i></i></li>
+            <li><b>04</b><span><span data-lang="en">Portal forms filled</span><span data-lang="fa">پر شدن فرم‌های درگاه</span></span><i></i></li>
+            <li><b>05</b><span><span data-lang="en">Attachments uploaded</span><span data-lang="fa">بارگذاری منضمات</span></span><i></i></li>
+            <li class="final"><b>06</b><span><span data-lang="en">Tracking code issued</span><span data-lang="fa">کد رهگیری صادر شد</span></span><i><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg></i></li>
+          </ol>
+        </div>
+        <div class="pbody">
+          <div>
+            <p class="meta"><span data-lang="en">2026, Python and Playwright</span><span data-lang="fa">۲۰۲۶، Python و Playwright</span></p>
+            <h3><span data-lang="en">Judicial e-filing, without an operator</span><span data-lang="fa">ثبت الکترونیک پرونده، بدون اپراتور</span></h3>
+            <p class="sum"><span data-lang="en">A chat bot that files court paperwork end to end, from the client's first message to the official tracking code.</span><span data-lang="fa">رباتی که پرونده‌ی قضایی را از اولین پیام مشتری تا کد رهگیری رسمی، کامل ثبت می‌کند.</span></p>
+          </div>
+          <div class="kpis">
+            <div><strong><span data-lang="en">30+</span><span data-lang="fa">+۳۰</span></strong><span><span data-lang="en">filing types</span><span data-lang="fa">نوع ثبت</span></span></div>
+            <div><strong><span data-lang="en">20,405</span><span data-lang="fa">۲۰٬۴۰۵</span></strong><span><span data-lang="en">court branches matched</span><span data-lang="fa">شعبه‌ی شناسایی‌شده</span></span></div>
+            <div><strong><span data-lang="en">240+</span><span data-lang="fa">+۲۴۰</span></strong><span><span data-lang="en">automated tests</span><span data-lang="fa">تست خودکار</span></span></div>
+          </div>
+          <span class="go"><span data-lang="en">Read the case study</span><span data-lang="fa">مشاهده‌ی جزئیات پروژه</span><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></span>
+        </div>
+      </a>
+
+      <a class="pcard flip-card reveal" href="projects/regional-value.html">
+        <div class="cover map"><canvas data-rings aria-label="{{Animation: searching rings around a map pin for the nearest block with a published value|انیمیشن: جستجوی حلقه‌ای برای نزدیک‌ترین بلوک دارای ارزش}}" role="img"></canvas></div>
+        <div class="pbody">
+          <div>
+            <p class="meta"><span data-lang="en">2026, Python and PDF reporting, public source code</span><span data-lang="fa">۲۰۲۶، Python و گزارش PDF، کد عمومی</span></p>
+            <h3><span data-lang="en">Regional property value, from a pin on the map</span><span data-lang="fa">ارزش منطقه‌ای ملک، با یک نقطه روی نقشه</span></h3>
+            <p class="sum"><span data-lang="en">In use at judicial e-services offices. Drop a pin or type an address. The bot finds the official tax value, works out land, building and ownership shares, and returns a PDF report.</span><span data-lang="fa">در حال استفاده در دفاتر خدمات الکترونیک قضایی. یک نقطه روی نقشه بگذارید یا آدرس بنویسید. ربات ارزش رسمی مالیاتی را پیدا می‌کند، عرصه، اعیانی و سهم مالکانه را حساب می‌کند و گزارش PDF تحویل می‌دهد.</span></p>
+          </div>
+          <div class="kpis">
+            <div><strong><span data-lang="en">4.5 km</span><span data-lang="fa">۴٫۵ کیلومتر</span></strong><span><span data-lang="en">nearest-block search</span><span data-lang="fa">جستجوی نزدیک‌ترین بلوک</span></span></div>
+            <div><strong><span data-lang="en">157</span><span data-lang="fa">۱۵۷</span></strong><span><span data-lang="en">automated tests</span><span data-lang="fa">تست خودکار</span></span></div>
+            <div><strong><span data-lang="en">10 s</span><span data-lang="fa">۱۰ ثانیه</span></strong><span><span data-lang="en">restart after a crash</span><span data-lang="fa">راه‌اندازی دوباره پس از قطعی</span></span></div>
+          </div>
+          <span class="go"><span data-lang="en">Read the case study</span><span data-lang="fa">مشاهده‌ی جزئیات پروژه</span><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></span>
+        </div>
+      </a>
+
+      <div class="nextup reveal">
+        <p><b><span data-lang="en">Next: AI document processing.</span><span data-lang="fa">پروژه‌ی بعدی: پردازش هوشمند اسناد.</span></b> <span data-lang="en">Extracting names, amounts and dates from scanned documents.</span><span data-lang="fa">استخراج نام، مبلغ و تاریخ از اسناد اسکن‌شده.</span></p>
+        <span class="tag"><span data-lang="en">In progress</span><span data-lang="fa">در حال ساخت</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h2"><span data-lang="en">What I can build for you</span><span data-lang="fa">چه کاری برایتان انجام می‌دهم</span></h2>
+    <div class="svc">
+      <div class="reveal">
+        <h3><span data-lang="en">Browser and portal automation</span><span data-lang="fa">اتوماسیون مرورگر و پرتال</span></h3>
+        <p><span data-lang="en">Forms, uploads and multi-step flows on websites that have no API.</span><span data-lang="fa">فرم، بارگذاری و فرایندهای چندمرحله‌ای روی سایت‌هایی که API ندارند.</span></p>
+      </div>
+      <div class="reveal">
+        <h3><span data-lang="en">Chat bots with data checks</span><span data-lang="fa">ربات گفتگو با اعتبارسنجی داده</span></h3>
+        <p><span data-lang="en">Bots that collect data, validate it, take payment in chat and pass it to your system.</span><span data-lang="fa">رباتی که داده را جمع می‌کند، بررسی می‌کند، پرداخت را داخل چت می‌گیرد و به سامانه‌ی شما می‌سپارد.</span></p>
+      </div>
+      <div class="reveal">
+        <h3><span data-lang="en">Document processing and reports</span><span data-lang="fa">پردازش اسناد و گزارش</span></h3>
+        <p><span data-lang="en">Read PDF, Word and Excel files, extract the data, and generate PDF reports, including right-to-left layouts.</span><span data-lang="fa">خواندن فایل‌های PDF، Word و Excel، استخراج داده و تولید گزارش PDF، شامل چیدمان راست‌به‌چپ.</span></p>
+      </div>
+      <div class="reveal">
+        <h3><span data-lang="en">Built to keep running</span><span data-lang="fa">ساخته‌شده برای کار مداوم</span></h3>
+        <p><span data-lang="en">Automated tests, retries, recovery after crashes and monitoring on your server.</span><span data-lang="fa">تست خودکار، تلاش مجدد، بازیابی پس از قطعی و پایش روی سرور شما.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="process" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h2"><span data-lang="en">How we work together</span><span data-lang="fa">روند همکاری</span></h2>
+    <ol class="steps">
+      <li class="reveal"><h3><span data-lang="en">You describe the process</span><span data-lang="fa">فرایند را توضیح می‌دهید</span></h3><p><span data-lang="en">A few lines or a screen recording is enough to start.</span><span data-lang="fa">چند خط توضیح یا ضبط صفحه برای شروع کافی است.</span></p></li>
+      <li class="reveal"><h3><span data-lang="en">I map the real steps</span><span data-lang="fa">مراحل واقعی را بررسی می‌کنم</span></h3><p><span data-lang="en">Including the exceptions and the points where it breaks.</span><span data-lang="fa">همراه با استثناها و جاهایی که کار گیر می‌کند.</span></p></li>
+      <li class="reveal"><h3><span data-lang="en">We agree on scope</span><span data-lang="fa">روی محدوده توافق می‌کنیم</span></h3><p><span data-lang="en">Scope, price and schedule are written down before work starts.</span><span data-lang="fa">محدوده، هزینه و زمان‌بندی پیش از شروع کار مکتوب می‌شود.</span></p></li>
+      <li class="reveal"><h3><span data-lang="en">I build, test and hand over</span><span data-lang="fa">می‌سازم، تست می‌کنم و تحویل می‌دهم</span></h3><p><span data-lang="en">You see it working in stages, and it is installed where you need it.</span><span data-lang="fa">مرحله‌به‌مرحله کار کردنش را می‌بینید و در محل موردنیازتان نصب می‌شود.</span></p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="about-teaser" style="padding-top:0">
+  <div class="wrap teaser">
+    <p class="years reveal"><span data-lang="en">9 yrs</span><span data-lang="fa">۹ سال</span><small><span data-lang="en">in judicial services: first filing by hand, now building the software that does it</span><span data-lang="fa">در خدمات قضایی؛ اول ثبت دستی پرونده، حالا ساخت نرم‌افزاری که همان کار را انجام می‌دهد</span></small></p>
+    <div class="teaser-body reveal">
+      <p><span data-lang="en">I came to software from the legal side. I know where these processes break because I spent years doing them by hand.</span><span data-lang="fa">از دنیای حقوق وارد نرم‌افزار شدم. می‌دانم این فرایندها کجا گیر می‌کنند، چون سال‌ها خودم دستی انجامشان داده‌ام.</span></p>
+      <div class="teaser-foot">
+        <img src="@assets/avatar.webp" alt="{{Portrait of Hadi Montazeran|تصویر هادی منتظران}}" width="56" height="56">
+        <a class="link-arrow" href="about.html"><span data-lang="en">Experience, education and skills</span><span data-lang="fa">سوابق، تحصیلات و مهارت‌ها</span><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <p class="eyebrow"><span data-lang="en">Contact</span><span data-lang="fa">تماس</span></p>
+        <h2><span data-lang="en">Have a process that still runs on copy and paste?</span><span data-lang="fa">فرایندی دارید که هنوز با کپی و پیست انجام می‌شود؟</span></h2>
+        <p class="lead"><span data-lang="en">I'm open to projects and full-time remote roles, with clients in Iran and abroad. Describe the process in a few lines, and I will tell you whether it can be automated and how.</span><span data-lang="fa">برای پروژه و همکاری تمام‌وقت دورکاری، با مشتریان داخل و خارج از ایران آماده‌ام. فرایندتان را در چند خط بنویسید تا بگویم آیا می‌شود خودکارش کرد و چطور.</span></p>
+      </div>
+      <div class="reach">
+        <span class="mail"><a href="mailto:hadimhm79@gmail.com" id="email">hadimhm79@gmail.com</a><button type="button" data-copy="email"><span data-copy-label>{{Copy|کپی}}</span></button></span>
+        <a class="out" href="tel:+989135229895"><span data-lang="en"><bdi dir="ltr">+98 913 522 9895</bdi></span><span data-lang="fa"><bdi dir="ltr">۰۹۱۳ ۵۲۲ ۹۸۹۵</bdi></span></a>
+        <a class="out" href="https://www.linkedin.com/in/hadi-montazeran-4b4931239" target="_blank" rel="noopener"><span data-lang="en">LinkedIn</span><span data-lang="fa">لینکدین</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span><span data-lang="en">© 2026 Hadi Montazeran</span><span data-lang="fa">© ۲۰۲۶ هادی منتظران</span></span>
+    <span><span data-lang="en">Project details are generalised. No client data is shown.</span><span data-lang="fa">جزئیات پروژه‌ها به‌صورت کلی آمده و هیچ اطلاعاتی از مشتریان نمایش داده نشده است.</span></span>
+  </div>
+</footer>
+<script src="@assets/site.js"></script>
+</body>
+</html>

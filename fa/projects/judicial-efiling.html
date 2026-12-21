@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>اتوماسیون ثبت الکترونیک پرونده · هادی منتظران</title>
+<meta name="description" content="نمونه‌کار: رباتی که پرونده‌ی قضایی را از پیام مشتری تا کد رهگیری رسمی ثبت می‌کند.">
+<link rel="canonical" href="https://hadimhm2000.github.io/fa/projects/judicial-efiling.html">
+<link rel="alternate" hreflang="en" href="https://hadimhm2000.github.io/projects/judicial-efiling.html">
+<link rel="alternate" hreflang="fa" href="https://hadimhm2000.github.io/fa/projects/judicial-efiling.html">
+<link rel="alternate" hreflang="x-default" href="https://hadimhm2000.github.io/projects/judicial-efiling.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="اتوماسیون ثبت الکترونیک پرونده · هادی منتظران">
+<meta property="og:description" content="نمونه‌کار: رباتی که پرونده‌ی قضایی را از پیام مشتری تا کد رهگیری رسمی ثبت می‌کند.">
+<meta property="og:url" content="https://hadimhm2000.github.io/fa/projects/judicial-efiling.html">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:image" content="https://hadimhm2000.github.io/assets/og-fa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">رفتن به محتوا</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><i aria-hidden="true"></i><span class="full">هادی منتظران</span><span class="short">منتظران</span></a>
+    <nav class="links" aria-label="منوی اصلی">
+      <a href="../index.html#work" aria-current="page">پروژه‌ها</a>
+      <a href="../about.html">درباره</a>
+      <a href="#contact">تماس</a>
+    </nav>
+    <a class="langlink" id="langlink" href="../../projects/judicial-efiling.html" hreflang="en" lang="en">English</a>
+  </div>
+</header>
+<div id="sentinel" style="position:absolute;top:0;height:8px;width:1px" aria-hidden="true"></div>
+<main id="main">
+<section class="phero">
+  <div class="wrap">
+    <a class="crumb" href="../index.html#work"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg>همه‌ی پروژه‌ها</a>
+    <div class="phero-grid">
+      <div>
+        <p class="inuse rise">در حال استفاده‌ی روزانه</p>
+        <h1 class="rise">ثبت الکترونیک پرونده، بدون اپراتور</h1>
+        <p class="lead rise d1">مشتری اطلاعات و مدارکش را در پیام‌رسان می‌فرستد و همان‌جا پرداخت می‌کند. سامانه کل فرایند ثبت را در درگاه رسمی انجام می‌دهد و کد رهگیری رسمی را برمی‌گرداند.</p>
+      </div>
+      <dl class="facts rise d2">
+        <div><dt>نقش</dt><dd>طراحی و ساخت، از ایده تا اجرا</dd></div>
+        <div><dt>سال</dt><dd class="num">۲۰۲۶</dd></div>
+        <div><dt>کاربران</dt><dd>اشخاص، دفاتر وکالت و واحدهای حقوقی شرکت‌ها</dd></div>
+        <div><dt>ابزارها</dt><dd><div class="chips"><span class="chip">Python</span><span class="chip">asyncio</span><span class="chip">Playwright</span><span class="chip">PyMuPDF</span><span class="chip">openpyxl</span><span class="chip">Next.js</span><span class="chip">Prisma</span><span class="chip">pytest</span></div></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="tldr" aria-label="خلاصه">
+  <div class="wrap">
+    <div><h2>مسئله</h2><p>هر ثبت پرونده یعنی ده‌ها فرم دستی در درگاهی بدون API.</p></div>
+    <div><h2>چه ساختم</h2><p>ربات گفتگو، پردازشگر مرورگر و پنل مدیریت که کل ثبت را انجام می‌دهند.</p></div>
+    <div><h2>نتیجه</h2><p>مشتری با گوشی ثبت می‌کند و سازمان‌ها ده‌ها پرونده را با یک فایل اکسل.</p></div>
+  </div>
+</section>
+
+<section class="stats" aria-label="پروژه در یک نگاه">
+  <div class="wrap">
+    <div class="stat"><strong>+۳۰</strong><span>نوع دادخواست، لایحه و درخواست که کامل خودکار شده‌اند</span></div>
+    <div class="stat"><strong>۲۰٬۴۰۵</strong><span>شعبه‌ی دادگاه که از فایل‌های اکسل دقیق شناسایی می‌شوند</span></div>
+    <div class="stat"><strong>+۲۴۰</strong><span>تست خودکار، از جمله روی نسخه‌های ذخیره‌شده‌ی صفحات واقعی</span></div>
+    <div class="stat"><strong>۰</strong><span>ریال اختلاف در نمونه‌ی مرجع، نسبت به ماشین‌حساب مورد استفاده‌ی وکلا</span></div>
+  </div>
+</section>
+
+
+<section class="sec">
+  <div class="wrap">
+    <div class="story reveal">
+      <h2>مسئله</h2>
+      <div class="story-body">
+        <p>هر ثبت یعنی ده‌ها فرم، استعلام هویت و پنجره‌ی پاپ‌آپ در درگاهی که API ندارد. دفاتر خدمات این کار را دستی و پرونده‌به‌پرونده انجام می‌دادند و یک اشتباه تایپی در کد ملی فقط در مرحله‌ی آخر معلوم می‌شد.</p>
+        <p>برای بانک‌ها و شرکت‌هایی که ماهانه صدها پرونده ثبت می‌کنند، همین گلوگاه اصلی بود.</p>
+      </div>
+    </div>
+    <div class="story reveal">
+      <h2>راه‌حل</h2>
+      <div class="story-body">
+        <p>دو برنامه که با یک API احرازهویت‌شده به هم وصل‌اند. یک ربات Python که گفتگو، اعتبارسنجی، پرداخت و یک پردازشگر مرورگر را اداره می‌کند و درگاه را پیش می‌برد.</p>
+        <p>یک پنل مدیریت Next.js همه‌ی رویدادهای پرونده را ثبت می‌کند و پرونده‌ها، پرداخت‌ها و صف را به‌صورت زنده نشان می‌دهد.</p>
+      </div>
+    </div>
+    <div class="story reveal">
+      <h2>نتیجه</h2>
+      <div class="story-body">
+        <ul class="outcomes">
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>مشتری به‌جای مراجعه‌ی حضوری، با گوشی پرونده ثبت می‌کند.</span></li>
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>خطای ورودی همان لحظه گرفته می‌شود، نه در مرحله‌ی آخر.</span></li>
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>سازمان‌ها با یک فایل اکسل ده‌ها پرونده را یک‌جا ثبت می‌کنند.</span></li>
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>درخواست‌های خارج از ساعت کاری در صف می‌مانند و صبح به ترتیب ثبت می‌شوند.</span></li>
+        </ul>
+        <p class="note">بررسی کد در صورت درخواست امکان‌پذیر است.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap pipe-head">
+    <div>
+      <h2 class="h2">مسیر یک درخواست</h2>
+      <p class="lead">شش مرحله از اولین پیام مشتری تا کد رهگیری رسمی.</p>
+    </div>
+    <div class="arrows">
+      <button type="button" id="prev" aria-label="مرحله‌ی قبل"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg></button>
+      <button type="button" id="next" aria-label="مرحله‌ی بعد"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></button>
+    </div>
+  </div>
+  <div class="track" id="track" tabindex="0" aria-label="مراحل یک درخواست">
+    <article class="stage"><span class="n">01</span><div><h3>گفتگو</h3><p>یک ماشین حالت با بیش از ۳۰۰ وضعیت، مشتری را در هر خدمت قدم‌به‌قدم پیش می‌برد.</p></div><span class="tech">aiogram 3, FSM</span></article>
+    <article class="stage"><span class="n">02</span><div><h3>اعتبارسنجی</h3><p>کد ملی هنگام تایپ بررسی می‌شود. فایل‌های اکسل گروهی با سلول‌های خطادارِ قرمز برمی‌گردند.</p></div><span class="tech">middleware, openpyxl</span></article>
+    <article class="stage"><span class="n">03</span><div><h3>پرداخت</h3><p>پرداخت داخل چت و کیف پولی که موجودی را رزرو می‌کند، و بعد فاکتور نهایی وقتی هزینه‌ی واقعی دادرسی معلوم شد.</p></div><span class="tech">payments API, wallet</span></article>
+    <article class="stage dots"><span class="n">04</span><div><h3>دروازه</h3><p>یک صف ماندگار کارها را در ساعات تعطیل و قطعی نگه می‌دارد و به ترتیب آزاد می‌کند.</p></div><span class="tech">file-backed queue</span></article>
+    <article class="stage"><span class="n">05</span><div><h3>پردازشگر مرورگر</h3><p>یک نشست Playwright فرم‌های درگاه را پر می‌کند. امضای الکترونیک تب اولویت‌دار خودش را دارد.</p></div><span class="tech">Playwright, Chromium</span></article>
+    <article class="stage fill"><span class="n">06</span><div><h3>خروجی</h3><p>کد رهگیری، PDFهای رسمی راست‌به‌چپ، و نسخه‌ی نهایی که روز بعد خودکار ارسال می‌شود.</p></div><span class="tech">reportlab, PyMuPDF</span></article>
+  </div>
+  <div class="wrap">
+    <p class="sync"><b>پنل مدیریت.</b> هر مرحله یک رویداد به پنل می‌فرستد. پنل پرونده‌ها، پرداخت‌ها، اعتبار، سود و قیف تبدیل را دنبال می‌کند و می‌تواند مستقیم به مشتری پیام بدهد.</p>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap demo">
+    <div class="demo-copy reveal">
+      <h2 class="h2">یکی از بررسی‌ها را امتحان کنید</h2>
+      <p>رقم آخر کد ملی از ۹ رقم اول محاسبه می‌شود. ربات با همین قاعده خطای تایپی را پیش از رسیدن به سامانه‌ی قضایی می‌گیرد.</p>
+    </div>
+    <form class="check reveal" id="idcheck" aria-labelledby="ck-title" novalidate>
+      <div class="check-head">
+        <strong id="ck-title">بررسی کد ملی را امتحان کنید؛ ربات این کار را روی هر پیام انجام می‌دهد</strong>
+        <span>خطای تایپی همان لحظه گرفته می‌شود، پیش از آنکه چیزی به سامانه‌ی قضایی برسد.</span>
+      </div>
+      <div class="field">
+        <label for="nid">شماره‌ی کد ملی</label>
+        <input class="big-input" id="nid" name="nid" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" maxlength="10" value="1234567891" aria-describedby="verdict">
+      </div>
+      <div class="digits" id="digits" aria-hidden="true"></div>
+      <p class="math" id="math" aria-hidden="true"></p>
+      <p class="verdict" id="verdict" role="status" aria-live="polite"></p>
+      <div class="check-foot">
+        <div class="btns">
+          <button type="button" class="chipbtn" id="typo">یک رقم را عوض کن</button>
+          <button type="button" class="chipbtn" id="reset">بازنشانی</button>
+        </div>
+        <small>عدد نمونه است و فقط در مرورگر شما اجرا می‌شود.</small>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h2">بخش‌های سخت کار</h2>
+    <p class="lead" style="margin-top:16px">اتوماسیون تا وقتی ساده است که صفحه تغییر نکند، نشست قطع نشود و بارگذاری نیمه‌کاره نماند.</p>
+    <div class="bento">
+      <article class="cell wide dots reveal">
+        <h3>درگاهی که API ندارد</h3>
+        <p>پاپ‌آپ، نوارهای بارگذاری تکراری و خروج اجباری اتفاق روزمره‌اند. یک جدول تصمیم مرکزی برای هر پاپ‌آپ مشخص می‌کند که باید دوباره تلاش کرد، از مشتری اصلاح خواست یا به مدیر هشدار داد. بعد از خروج اجباری، ربات دوباره وارد می‌شود و همان مرحله را بدون پاک کردن کار ادامه می‌دهد.</p>
+      </article>
+      <article class="cell reveal">
+        <h3>یک مرورگر، مشتریان متعدد</h3>
+        <p>همه‌ی کارها در یک صف و به ترتیب ثبت می‌شوند. وقتی کاری منتظر مشتری است، تبش را نگه می‌دارد و پردازشگر در تب تازه‌ای ادامه می‌دهد.</p>
+      </article>
+      <article class="cell tint reveal">
+        <h3>دسته‌هایی که با ری‌استارت از بین نمی‌روند</h3>
+        <p>هر سطر اکسل کلید یکتا دارد، پس با ری‌استارت همان پرونده دوباره ثبت نمی‌شود و در پایان گزارش دسته ارسال می‌شود.</p>
+      </article>
+      <article class="cell wide fill reveal">
+        <p class="big ltr">۱٬۲۸۸٬۹۲۵٬۳۹۸<small>ریال</small></p>
+        <h3>دقیق تا ریال</h3>
+        <p>خسارت تأخیر تأدیه بر اساس شاخص قیمت بانک مرکزی محاسبه می‌شود. سامانه هر ماه جدیدترین گزارش PDF را دانلود و استخراج می‌کند و ماه‌های جدید را به سری قبلی وصل می‌کند. نتیجه در نمونه‌ی مرجع دقیقاً با ماشین‌حسابی که وکلا استفاده می‌کنند یکی است.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="updates" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h2">سه مشکل از استفاده‌ی واقعی</h2>
+    <p class="lead" style="margin-top:16px">چه چیزی در عمل درست کار نکرد و چه تغییری کرد.</p>
+    <ul class="fixes">
+      <li class="fix reveal"><span class="area">صف</span><dl><dt>مشکل</dt><dd class="p">ری‌استارت ربات ممکن بود کارهای ثبتِ منتظر در صف را از بین ببرد.</dd><dt>راه‌حل</dt><dd class="f">کارهای صف روی دیسک ثبت می‌شوند و بعد از ری‌استارت خودکار به صف برمی‌گردند.</dd></dl></li>
+      <li class="fix reveal"><span class="area">منضمات</span><dl><dt>مشکل</dt><dd class="p">«تأیید همه» حتی وقتی همه‌ی منضمات ذخیره شده بود، ناموفق گزارش می‌شد.</dd><dt>راه‌حل</dt><dd class="f">تلاش مجددی که هیچ هشداری ندهد و همه‌ی منضمات مورد انتظار را نشان دهد، موفق حساب می‌شود. پاپ‌آپ «تأخیر در اجرای سرویس» باعث تلاش مجدد می‌شود، نه شکست.</dd></dl></li>
+      <li class="fix reveal"><span class="area">امضا</span><dl><dt>مشکل</dt><dd class="p">امضای الکترونیک ناموفق، مشتری را به پیگیری دستی می‌فرستاد و پاپ‌آپ ورود هم‌زمان، مرحله را خراب می‌کرد.</dd><dt>راه‌حل</dt><dd class="f">درخواست امضای دوباره بعد از ۲۰ دقیقه خودکار فعال می‌شود و پاپ‌آپ ورود هم‌زمان، ابتدا ورود دوباره‌ی مدیر را فعال می‌کند.</dd></dl></li>
+    </ul>
+  </div>
+</section>
+
+<section style="padding-bottom:clamp(56px,8vw,96px)">
+  <div class="wrap">
+    <a class="next" href="regional-value.html">
+      <div><small>پروژه‌ی بعدی</small><strong>ارزش منطقه‌ای ملک، با یک نقطه روی نقشه</strong></div>
+      <span class="go"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></span>
+    </a>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <p class="eyebrow">تماس</p>
+        <h2>فرایندی دارید که هنوز با کپی و پیست انجام می‌شود؟</h2>
+        <p class="lead">برای پروژه و همکاری تمام‌وقت دورکاری، با مشتریان داخل و خارج از ایران آماده‌ام. فرایندتان را در چند خط بنویسید تا بگویم آیا می‌شود خودکارش کرد و چطور.</p>
+      </div>
+      <div class="reach">
+        <span class="mail"><a href="mailto:hadimhm79@gmail.com" id="email">hadimhm79@gmail.com</a><button type="button" data-copy="email"><span data-copy-label>کپی</span></button></span>
+        <a class="out" href="tel:+989135229895"><bdi dir="ltr">۰۹۱۳ ۵۲۲ ۹۸۹۵</bdi></a>
+        <a class="out" href="https://www.linkedin.com/in/hadi-montazeran-4b4931239" target="_blank" rel="noopener">لینکدین</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span>© ۲۰۲۶ هادی منتظران</span>
+    <span>جزئیات پروژه‌ها به‌صورت کلی آمده و هیچ اطلاعاتی از مشتریان نمایش داده نشده است.</span>
+  </div>
+</footer>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

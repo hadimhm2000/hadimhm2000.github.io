@@ -1,27 +1,25 @@
-# Hadi Montazeran
+# Hadi Montazeran, portfolio
 
-**Automation Developer | Python · RPA · AI Document Processing**
+Bilingual portfolio on GitHub Pages: English at `/`, Persian at `/fa/`. Plain HTML, CSS and JavaScript.
 
-Personal portfolio site in English and Persian. Plain HTML, CSS and JavaScript with no build step, ready for GitHub Pages.
+**Edit the pages in `src/`, not in the root or `fa/`.** Then run:
 
-## Pages
+    python tools/build.py
 
-| File | Content |
-|---|---|
-| `index.html` | Home: introduction, live ID-check demo, project cards |
-| `projects/judicial-efiling.html` | Case study: judicial e-filing automation |
-| `projects/regional-value.html` | Case study: regional property value bot, with a ring-search animation and an ownership-share calculator |
-| `about.html` | Background, experience, education and skills |
-| `assets/` | Shared styles, scripts, portrait and icon |
+and commit everything. The script needs only Python's standard library.
 
-The language switch (EN / فا) is remembered across pages.
+## Adding screenshots
 
-## Adding a project
+1. Put the images in `assets/shots/` (WebP or PNG, with no real client data).
+2. List them in `src/shots.json`:
 
-1. Copy one of the files in `projects/` and replace its content.
-2. Add a card for it in the `#work` section of `index.html`.
-3. Point the "Next project" links at it.
+       "judicial-efiling": [
+         {"file": "bot-1.webp", "en": "The client's first message", "fa": "اولین پیام مشتری"}
+       ]
 
-## Publish with GitHub Pages
+3. For the demo video on the home page: `"home_video": {"file": "demo.mp4", "poster": "demo.webp"}`
+4. Run the build. The gallery stays hidden while its list is empty.
 
-Settings → Pages → Source: **Deploy from a branch** → Branch: `main` / root.
+## Publishing
+
+Settings → Pages → Deploy from a branch → `main` / root.

@@ -14,19 +14,17 @@
     fa:{copy:"کپی",copied:"کپی شد",prev:"مرحله‌ی قبل",next:"مرحله‌ی بعد"}
   };
 
-  /* ---------- language ---------- */
-  var bEn=document.getElementById("lang-en"),bFa=document.getElementById("lang-fa");
-  function setLang(l,save){
-    root.setAttribute("lang",l);root.setAttribute("dir",l==="fa"?"rtl":"ltr");
-    if(bEn){bEn.setAttribute("aria-pressed",l==="en");bFa.setAttribute("aria-pressed",l==="fa")}
-    var tm=document.querySelector('meta[name="x-titles"]'),t=tm&&tm.getAttribute("data-"+l);if(t)document.title=t;
-    document.querySelectorAll("[data-copy-label]").forEach(function(el){el.textContent=COMMON[l].copy});
-    var p=document.getElementById("prev"),n=document.getElementById("next");
-    if(p)p.setAttribute("aria-label",COMMON[l].prev);if(n)n.setAttribute("aria-label",COMMON[l].next);
-    if(save){try{localStorage.setItem("lang",l)}catch(e){}}
+  /* ---------- language: each language has its own page ---------- */
+  function initLang(){
+    var l=lang();
     listeners.forEach(function(fn){fn(l)});
   }
-  if(bEn){bEn.addEventListener("click",function(){setLang("en",true)});bFa.addEventListener("click",function(){setLang("fa",true)})}
+  /* old "#fa" links go to the Persian page; keep the section when switching */
+  var alt=document.getElementById("langlink");
+  if(alt){
+    if(location.hash==="#fa"&&lang()==="en")location.replace(alt.href);
+    alt.addEventListener("click",function(){if(location.hash&&location.hash!=="#fa")alt.hash=location.hash});
+  }
 
   /* ---------- nav border once scrolled ---------- */
   var top=document.querySelector(".top"),sentinel=document.getElementById("sentinel");
@@ -58,10 +56,10 @@
   var idForm=document.getElementById("idcheck");
   if(idForm){
     var T={
-      en:{check:"check",expect:"expected",got:"got",ok:"Valid. The check digit matches.",
+      en:{check:"check",ok:"Valid. The check digit matches.",
           bad:function(e){return "Invalid. The last digit should be "+e+"."},
           len:function(n){return "Enter 10 digits ("+n+" so far)."},rep:"Invalid. Repeated digits are never a real ID."},
-      fa:{check:"کنترل",expect:"expected",got:"got",ok:"معتبر است. رقم کنترل درست است.",
+      fa:{check:"کنترل",ok:"معتبر است. رقم کنترل درست است.",
           bad:function(e){return "نامعتبر است. رقم آخر باید "+fa(e)+" باشد."},
           len:function(n){return "۱۰ رقم وارد کنید (تاکنون "+fa(n)+" رقم)."},rep:"نامعتبر است. کد ملی با ارقام تکراری وجود ندارد."}
     };
@@ -80,7 +78,9 @@
       if(v.length<10){math.innerHTML="&nbsp;";verdict.className="verdict wait";verdict.textContent=t.len(v.length);return}
       var s=0;for(var j=0;j<9;j++)s+=(+v[j])*(10-j);
       var r=s%11,exp=r<2?r:11-r,got=+v[9];
-      math.innerHTML='sum = <em>'+s+'</em> &nbsp; '+s+' mod 11 = <em>'+r+'</em> &nbsp; '+t.expect+' <em>'+exp+'</em>, '+t.got+' <em>'+got+'</em>';
+      math.innerHTML=lang()==="fa"
+        ?'مجموع: <em>'+fa(s)+'</em> &nbsp; باقی‌مانده بر ۱۱: <em>'+fa(r)+'</em> &nbsp; رقم درست: <em>'+fa(exp)+'</em>، رقم واردشده: <em>'+fa(got)+'</em>'
+        :'sum = <em>'+s+'</em> &nbsp; '+s+' mod 11 = <em>'+r+'</em> &nbsp; expected <em>'+exp+'</em>, got <em>'+got+'</em>';
       if(/^(\d)\1{9}$/.test(v)){verdict.className="verdict bad";verdict.textContent=t.rep;return}
       if(exp===got){verdict.className="verdict ok";verdict.innerHTML=okIcon+"<span>"+t.ok+"</span>"}
       else{verdict.className="verdict bad";verdict.textContent=t.bad(exp)}
@@ -274,9 +274,5 @@
     }
   });
 
-  /* ---------- start ---------- */
-  var startLang="en";
-  try{var s=localStorage.getItem("lang");if(s==="fa"||s==="en")startLang=s}catch(e){}
-  if(location.hash==="#fa")startLang="fa";
-  setLang(startLang,false);
+  initLang();
 })();

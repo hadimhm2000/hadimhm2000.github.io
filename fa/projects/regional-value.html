@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ربات ارزش منطقه‌ای ملک · هادی منتظران</title>
+<meta name="description" content="نمونه‌کار: ارزش رسمی ملک از یک نقطه روی نقشه، با محاسبه‌ی عرصه، اعیانی و سهم مالکانه و گزارش PDF.">
+<link rel="canonical" href="https://hadimhm2000.github.io/fa/projects/regional-value.html">
+<link rel="alternate" hreflang="en" href="https://hadimhm2000.github.io/projects/regional-value.html">
+<link rel="alternate" hreflang="fa" href="https://hadimhm2000.github.io/fa/projects/regional-value.html">
+<link rel="alternate" hreflang="x-default" href="https://hadimhm2000.github.io/projects/regional-value.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ربات ارزش منطقه‌ای ملک · هادی منتظران">
+<meta property="og:description" content="نمونه‌کار: ارزش رسمی ملک از یک نقطه روی نقشه، با محاسبه‌ی عرصه، اعیانی و سهم مالکانه و گزارش PDF.">
+<meta property="og:url" content="https://hadimhm2000.github.io/fa/projects/regional-value.html">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:image" content="https://hadimhm2000.github.io/assets/og-fa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">رفتن به محتوا</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><i aria-hidden="true"></i><span class="full">هادی منتظران</span><span class="short">منتظران</span></a>
+    <nav class="links" aria-label="منوی اصلی">
+      <a href="../index.html#work" aria-current="page">پروژه‌ها</a>
+      <a href="../about.html">درباره</a>
+      <a href="#contact">تماس</a>
+    </nav>
+    <a class="langlink" id="langlink" href="../../projects/regional-value.html" hreflang="en" lang="en">English</a>
+  </div>
+</header>
+<div id="sentinel" style="position:absolute;top:0;height:8px;width:1px" aria-hidden="true"></div>
+<main id="main">
+<section class="phero">
+  <div class="wrap">
+    <a class="crumb" href="../index.html#work"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg>همه‌ی پروژه‌ها</a>
+    <div class="phero-grid">
+      <div>
+        <p class="inuse rise">در حال استفاده در دفاتر خدمات الکترونیک قضایی</p>
+        <h1 class="rise">ارزش منطقه‌ای ملک، با یک نقطه روی نقشه</h1>
+        <p class="lead rise d1">رباتی که در دفاتر خدمات الکترونیک قضایی استفاده می‌شود. کارمند دفتر یک نقطه روی نقشه می‌گذارد یا آدرس را می‌نویسد و ربات ارزش رسمی مالیاتی ملک را، با محاسبه‌ی عرصه، اعیانی و سهم مالک، در قالب گزارش PDF تحویل می‌دهد.</p>
+      </div>
+      <dl class="facts rise d2">
+        <div><dt>نقش</dt><dd>طراحی و ساخت، از ایده تا اجرا</dd></div>
+        <div><dt>سال</dt><dd class="num">۲۰۲۶</dd></div>
+        <div><dt>کاربران</dt><dd>دفاتر خدمات الکترونیک قضایی، با اشتراک</dd></div>
+        <div><dt>کد</dt><dd><a class="link-arrow ltr" style="overflow-wrap:anywhere" href="https://github.com/hadimhm2000/regional_value" target="_blank" rel="noopener">github.com/<wbr>hadimhm2000/<wbr>regional_value</a></dd></div>
+        <div><dt>ابزارها</dt><dd><div class="chips"><span class="chip">Python</span><span class="chip">aiogram 3</span><span class="chip">requests</span><span class="chip">BeautifulSoup</span><span class="chip">reportlab</span><span class="chip">SQLite</span><span class="chip">PowerShell</span><span class="chip">pytest</span></div></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="tldr" aria-label="خلاصه">
+  <div class="wrap">
+    <div><h2>مسئله</h2><p>کارمند دفتر ارزش رسمی را بلوک‌به‌بلوک پیدا و سهم‌ها را دستی حساب می‌کرد.</p></div>
+    <div><h2>چه ساختم</h2><p>رباتی که از یک نقطه یا آدرس، ارزش‌گذاری کامل می‌سازد.</p></div>
+    <div><h2>نتیجه</h2><p>گزارش PDF با موقعیت و همه‌ی مراحل محاسبه، که دفاتر با اشتراک استفاده می‌کنند.</p></div>
+  </div>
+</section>
+
+<section class="stats" aria-label="پروژه در یک نگاه">
+  <div class="wrap">
+    <div class="stat"><strong>۱۶ هزار</strong><span>خط کد Python، به‌علاوه‌ی ۲٬۷۰۰ خط تست</span></div>
+    <div class="stat"><strong>۱۵۷</strong><span>تست خودکار در ۱۲ مجموعه، شامل سناریوهای کامل ربات و امنیت</span></div>
+    <div class="stat"><strong>۱۴</strong><span>حلقه‌ی جستجو، از ۵۰ متر تا ۴٫۵ کیلومتر</span></div>
+    <div class="stat"><strong>۲ هفته</strong><span>از اولین commit تا نصب روی ویندوز سرور</span></div>
+  </div>
+</section>
+
+
+<section class="sec">
+  <div class="wrap">
+    <div class="story reveal">
+      <h2>مسئله</h2>
+      <div class="story-body">
+        <p>هزینه‌ی دادرسی و بسیاری از دعاوی ملکی به ارزش منطقه‌ای رسمی ملک بستگی دارد. برای به دست آوردنش باید بلوک درست را در سایت سازمان امور مالیاتی پیدا می‌کردند، ارزش هر متر مربع را می‌خواندند و بعد عرصه، اعیانی و سهم مالکانه را دستی حساب می‌کردند.</p>
+        <p>یک اشتباه در سهم تودرتو، مثل «نیم سهم از ۱۸۵ سهمِ ۳ دانگ»، نتیجه را عوض می‌کند.</p>
+      </div>
+    </div>
+    <div class="story reveal">
+      <h2>راه‌حل</h2>
+      <div class="story-body">
+        <p>سایت مالیاتی یک صفحه‌ی ASP.NET WebForms بدون API است. ربات ارسال فرم را با مختصات بازسازی می‌کند، بلوک، ردیف و ارزش‌های مسکونی، اداری و تجاری را استخراج می‌کند و پیش از تطبیق فیلدها، حروف فارسی و عربی را یکسان می‌کند.</p>
+        <p>همه‌ی منطق ارزش‌گذاری در ماژول‌های Python خالص و بدون وابستگی به ربات است، پس همان کد در ربات، اسکریپت‌های مدیریتی و تست‌ها اجرا می‌شود.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap demo">
+    <div class="demo-copy reveal">
+      <h2 class="h2">وقتی نقطه ارزش ندارد</h2>
+      <p>پارک‌ها، محله‌های تازه‌ساز و حاشیه‌ی شهر اغلب ارزش منتشرشده ندارند. ربات در این حالت حلقه‌به‌حلقه به بیرون جستجو می‌کند، در هر حلقه ۸ تا ۱۶ نقطه، و هر حلقه را نیم‌گام می‌چرخاند تا پوشش بهتری داشته باشد.</p>
+      <p>جستجوها به‌صورت موازی و در یک بودجه‌ی زمانی اجرا می‌شوند و بلوکی پذیرفته می‌شود که در همان شهرِ نقطه باشد.</p>
+    </div>
+    <div class="mapbox reveal"><canvas data-rings data-big role="img" aria-label="انیمیشن: جستجوی حلقه‌ای برای نزدیک‌ترین بلوک دارای ارزش"></canvas></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap demo">
+    <div class="demo-copy reveal">
+      <h2 class="h2">سهم مالکانه، دقیق</h2>
+      <p>اسناد سهم را به دانگ، سهم از سهم یا درصد می‌نویسند و اغلب چند مرحله تودرتو. ربات هر مرحله را به کسر دقیق تبدیل و در هم ضرب می‌کند، پس تا مبلغ نهایی ریالی هیچ گردکردنی اتفاق نمی‌افتد.</p>
+      <p class="note">این ماشین‌حساب نسخه‌ی مستقیم ماژول سهم مالکانه‌ی ربات است. یکی از مراحل را تغییر دهید.</p>
+    </div>
+    <form class="calc reveal" id="share" novalidate onsubmit="return false">
+      <div class="field">
+        <label for="share-value">ارزش کل ملک (ریال)</label>
+        <input id="share-value" class="ltr mono" inputmode="numeric" value="12,000,000,000" autocomplete="off">
+      </div>
+      <div id="share-rows"></div>
+      <div><button type="button" class="chipbtn" id="share-add">افزودن مرحله</button></div>
+      <div id="share-out" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap pipe-head">
+    <div>
+      <h2 class="h2">از نقطه تا گزارش</h2>
+      <p class="lead">پنج مرحله، هر کدام یک ماژول جدا با تست‌های خودش.</p>
+    </div>
+    <div class="arrows">
+      <button type="button" id="prev" aria-label="مرحله‌ی قبل"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg></button>
+      <button type="button" id="next" aria-label="مرحله‌ی بعد"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></button>
+    </div>
+  </div>
+  <div class="track" id="track" tabindex="0" aria-label="مراحل از نقطه تا گزارش">
+    <article class="stage"><span class="n">01</span><div><h3>موقعیت</h3><p>یک نقطه روی نقشه، یا آدرس فارسی که با سرویس مکان‌یابی به مختصات تبدیل می‌شود.</p></div><span class="tech">geocoding API</span></article>
+    <article class="stage"><span class="n">02</span><div><h3>استعلام ارزش</h3><p>ارسال فرم با مختصات بازسازی و بلوک، ردیف و ارزش‌ها از HTML استخراج می‌شود.</p></div><span class="tech">requests, BeautifulSoup</span></article>
+    <article class="stage dots"><span class="n">03</span><div><h3>نزدیک‌ترین بلوک</h3><p>اگر نقطه ارزش نداشت، جستجوی موازی حلقه‌ای نزدیک‌ترین بلوک دارای ارزش را در همان شهر پیدا می‌کند.</p></div><span class="tech">ThreadPoolExecutor</span></article>
+    <article class="stage"><span class="n">04</span><div><h3>ارزش‌گذاری</h3><p>ارزش عرصه و اعیانی بر اساس شهرستان، کاربری و نوع سازه، با قواعد طبقه، پارکینگ و مرحله‌ی ساخت.</p></div><span class="tech">Decimal, Fraction</span></article>
+    <article class="stage fill"><span class="n">05</span><div><h3>گزارش PDF</h3><p>گزارش راست‌به‌چپ همراه با نقشه‌ی موقعیت و همه‌ی مراحل محاسبه.</p></div><span class="tech">reportlab, static maps</span></article>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h2">ساخته‌شده برای پایداری</h2>
+    <p class="lead" style="margin-top:16px">دفاتر در ساعت کاری به آن متکی‌اند، پس ربات حول خطاهایی طراحی شده که واقعاً پیش می‌آیند.</p>
+    <div class="bento">
+      <article class="cell wide dots reveal">
+        <h3>فرم نیمه‌کاره با ری‌استارت پاک نمی‌شود</h3>
+        <p>وضعیت گفتگو به‌جای حافظه در SQLite ذخیره می‌شود. به‌روزرسانی کد یا ری‌استارت سرور هیچ‌کس را به سؤال اول برنمی‌گرداند.</p>
+      </article>
+      <article class="cell reveal">
+        <h3>تلاش دوباره برای API ناپایدار</h3>
+        <p>خطاهای کوتاه سرور پیام‌رسان با فاصله‌ی افزایشی تکرار می‌شوند، ولی فقط برای درخواست‌هایی که تکرارشان بی‌خطر است.</p>
+      </article>
+      <article class="cell tint reveal">
+        <h3>می‌فهمد سایت مالیاتی قطع است</h3>
+        <p>خطاهای پیاپی، منبع را قطع علامت می‌زند. کاربرانی که در زمان قطعی درخواست داده‌اند، به محض وصل شدن خبردار می‌شوند.</p>
+      </article>
+      <article class="cell wide fill reveal">
+        <p class="big ltr">۱۰<small>ثانیه</small></p>
+        <h3>بازگشت پس از قطعی</h3>
+        <p>روی ویندوز سرور، یک تسک ناظر با روشن شدن سرور اجرا می‌شود و ربات را ۱۰ ثانیه پس از هر قطعی دوباره بالا می‌آورد. یک پایشگر هر ۵ دقیقه هر دو را بررسی می‌کند و هشدارهای مدیر محدود می‌شوند و در زمان قطعی اینترنت در صف می‌مانند.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="fixes" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h2">سه مشکل از استفاده‌ی واقعی</h2>
+    <p class="lead" style="margin-top:16px">چه چیزی در عمل درست کار نکرد و چه تغییری کرد.</p>
+    <ul class="fixes">
+      <li class="fix reveal"><span class="area">گزارش</span><dl><dt>مشکل</dt><dd class="p">وقتی ساخت یا ارسال PDF خطا می‌داد، به کاربر گفته می‌شد ۳۰ دقیقه بعد برگردد.</dd><dt>راه‌حل</dt><dd class="f">ربات در پس‌زمینه هر دقیقه دوباره تلاش می‌کند، تا ۱۰ بار. اگر همه ناموفق باشد، نتیجه به‌صورت متن ارسال، به مدیر اطلاع داده و اعتبار رایگان برگردانده می‌شود.</dd></dl></li>
+      <li class="fix reveal"><span class="area">API پیام‌رسان</span><dl><dt>مشکل</dt><dd class="p">یک خطای لحظه‌ای سرور پیام‌رسان، گفتگو را وسط فرم قطع می‌کرد.</dd><dt>راه‌حل</dt><dd class="f">درخواست‌ها بعد از ۱، ۳ و ۶ ثانیه تکرار می‌شوند. خطای timeout تکرار نمی‌شود تا هیچ پیامی دو بار ارسال نشود.</dd></dl></li>
+      <li class="fix reveal"><span class="area">ارزش‌گذاری</span><dl><dt>مشکل</dt><dd class="p">نقاطی که ارزش منتشرشده نداشتند، به بن‌بست می‌رسیدند.</dd><dt>راه‌حل</dt><dd class="f">جستجوی حلقه‌ای نزدیک‌ترین بلوک دارای ارزش را در همان شهر پیدا می‌کند. پیام و PDF فاصله و بلوک استفاده‌شده را اعلام می‌کنند.</dd></dl></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h2">فراتر از ارزش منطقه‌ای</h2>
+    <div class="twocol">
+      <div class="reveal">
+        <h3>ماشین‌حساب‌های حقوقی</h3>
+        <ul>
+          <li><b>خسارت تأخیر تأدیه</b><span>بر اساس شاخص قیمت بانک مرکزی که هر ماه از PDF رسمی دریافت و استخراج می‌شود.</span></li>
+          <li><b>هزینه‌ی دادرسی و تمبر حق‌الوکاله</b><span>نرخ‌های پلکانی فعلی برای بدوی، تجدیدنظر و فرجام.</span></li>
+          <li><b>دیه و سهم‌الارث</b><span>جدول ۲۳۴ مورد آسیب، و سهم‌الارثی که روی ۳۰٬۰۰۰ خانواده‌ی تصادفی با ماشین‌حساب مرجع سنجیده شده است.</span></li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <h3>اداره‌ی آن به‌عنوان محصول</h3>
+        <ul>
+          <li><b>اشتراک و دوره‌ی آزمایشی</b><span>طرح‌های اشتراک، استعلام آزمایشی رایگان، کد تخفیف و رسید PDF.</span></li>
+          <li><b>دوره‌ی رایگان</b><span>با یک دستور مدیر، همه‌ی بخش‌ها برای همه‌ی کاربران به تعداد روز مشخص رایگان می‌شود؛ با ری‌استارت پاک نمی‌شود و اطلاع‌رسانی هم می‌کند.</span></li>
+          <li><b>ابزارهای مدیریت</b><span>پیام همگانی به گروه‌های کاربران، پیگیری کاربران آزمایشی، پشتیبان‌گیری روزانه.</span></li>
+          <li><b>هشدار اشتراک مشترک</b><span>استفاده‌ی غیرعادی که نشان می‌دهد یک اشتراک بین چند دفتر استفاده می‌شود را علامت می‌زند.</span></li>
+        </ul>
+      </div>
+    </div>
+    <p style="margin-top:36px"><a class="btn btn-primary" href="https://github.com/hadimhm2000/regional_value" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M208.31,75.68A59.78,59.78,0,0,0,202.93,28,8,8,0,0,0,196,24a59.75,59.75,0,0,0-48,24H124A59.75,59.75,0,0,0,76,24a8,8,0,0,0-6.93,4,59.78,59.78,0,0,0-5.38,47.68A58.14,58.14,0,0,0,56,104v8a56.06,56.06,0,0,0,48.44,55.47A39.8,39.8,0,0,0,96,192v8H72a24,24,0,0,1-24-24A40,40,0,0,0,8,136a8,8,0,0,0,0,16,24,24,0,0,1,24,24,40,40,0,0,0,40,40H96v16a8,8,0,0,0,16,0V192a24,24,0,0,1,48,0v40a8,8,0,0,0,16,0V192a39.8,39.8,0,0,0-8.44-24.53A56.06,56.06,0,0,0,216,112v-8A58.14,58.14,0,0,0,208.31,75.68ZM200,112a40,40,0,0,1-40,40H112a40,40,0,0,1-40-40v-8a41.74,41.74,0,0,1,6.9-22.48A8,8,0,0,0,80,73.83a43.81,43.81,0,0,1,.79-33.58,43.88,43.88,0,0,1,32.32,20.06A8,8,0,0,0,119.82,64h32.35a8,8,0,0,0,6.74-3.69,43.87,43.87,0,0,1,32.32-20.06A43.81,43.81,0,0,1,192,73.83a8.09,8.09,0,0,0,1,7.65A41.72,41.72,0,0,1,200,104Z"/></svg>مشاهده‌ی کد در GitHub</a></p>
+  </div>
+</section>
+
+<section style="padding-bottom:clamp(56px,8vw,96px)">
+  <div class="wrap">
+    <a class="next" href="judicial-efiling.html">
+      <div><small>پروژه‌ی بعدی</small><strong>ثبت الکترونیک پرونده، بدون اپراتور</strong></div>
+      <span class="go"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></span>
+    </a>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <p class="eyebrow">تماس</p>
+        <h2>فرایندی دارید که هنوز با کپی و پیست انجام می‌شود؟</h2>
+        <p class="lead">برای پروژه و همکاری تمام‌وقت دورکاری، با مشتریان داخل و خارج از ایران آماده‌ام. فرایندتان را در چند خط بنویسید تا بگویم آیا می‌شود خودکارش کرد و چطور.</p>
+      </div>
+      <div class="reach">
+        <span class="mail"><a href="mailto:hadimhm79@gmail.com" id="email">hadimhm79@gmail.com</a><button type="button" data-copy="email"><span data-copy-label>کپی</span></button></span>
+        <a class="out" href="tel:+989135229895"><bdi dir="ltr">۰۹۱۳ ۵۲۲ ۹۸۹۵</bdi></a>
+        <a class="out" href="https://www.linkedin.com/in/hadi-montazeran-4b4931239" target="_blank" rel="noopener">لینکدین</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span>© ۲۰۲۶ هادی منتظران</span>
+    <span>جزئیات پروژه‌ها به‌صورت کلی آمده و هیچ اطلاعاتی از مشتریان نمایش داده نشده است.</span>
+  </div>
+</footer>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

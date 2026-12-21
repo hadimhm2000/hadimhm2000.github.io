@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="{{en|fa}}" dir="{{ltr|rtl}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{Judicial e-filing automation, case study · Hadi Montazeran|اتوماسیون ثبت الکترونیک پرونده · هادی منتظران}}</title>
+<meta name="description" content="{{Case study: a bot that files court paperwork end to end, from a chat message to an official tracking code.|نمونه‌کار: رباتی که پرونده‌ی قضایی را از پیام مشتری تا کد رهگیری رسمی ثبت می‌کند.}}">
+<!-- seo -->
+<link rel="icon" href="@assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="@assets/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main"><span data-lang="en">Skip to content</span><span data-lang="fa">رفتن به محتوا</span></a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><i aria-hidden="true"></i><span class="full"><span data-lang="en">Hadi Montazeran</span><span data-lang="fa">هادی منتظران</span></span><span class="short"><span data-lang="en">Hadi M.</span><span data-lang="fa">منتظران</span></span></a>
+    <nav class="links" aria-label="{{Main|منوی اصلی}}">
+      <a href="../index.html#work" aria-current="page"><span data-lang="en">Projects</span><span data-lang="fa">پروژه‌ها</span></a>
+      <a href="../about.html"><span data-lang="en">About</span><span data-lang="fa">درباره</span></a>
+      <a href="#contact"><span data-lang="en">Contact</span><span data-lang="fa">تماس</span></a>
+    </nav>
+    <a class="langlink" id="langlink" href="@other" hreflang="{{fa|en}}" lang="{{fa|en}}">{{فارسی|English}}</a>
+  </div>
+</header>
+<div id="sentinel" style="position:absolute;top:0;height:8px;width:1px" aria-hidden="true"></div>
+<main id="main">
+<section class="phero">
+  <div class="wrap">
+    <a class="crumb" href="../index.html#work"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg><span data-lang="en">All projects</span><span data-lang="fa">همه‌ی پروژه‌ها</span></a>
+    <div class="phero-grid">
+      <div>
+        <p class="inuse rise"><span data-lang="en">In daily use</span><span data-lang="fa">در حال استفاده‌ی روزانه</span></p>
+        <h1 class="rise"><span data-lang="en">Judicial e&#8209;filing, without an operator</span><span data-lang="fa">ثبت الکترونیک پرونده، بدون اپراتور</span></h1>
+        <p class="lead rise d1"><span data-lang="en">Clients send their details and documents in a messaging app and pay in the chat. The system completes the whole filing in the government portal and returns the official tracking code.</span><span data-lang="fa">مشتری اطلاعات و مدارکش را در پیام‌رسان می‌فرستد و همان‌جا پرداخت می‌کند. سامانه کل فرایند ثبت را در درگاه رسمی انجام می‌دهد و کد رهگیری رسمی را برمی‌گرداند.</span></p>
+      </div>
+      <dl class="facts rise d2">
+        <div><dt><span data-lang="en">Role</span><span data-lang="fa">نقش</span></dt><dd><span data-lang="en">Designed and built it, from product to production</span><span data-lang="fa">طراحی و ساخت، از ایده تا اجرا</span></dd></div>
+        <div><dt><span data-lang="en">Year</span><span data-lang="fa">سال</span></dt><dd class="num"><span data-lang="en">2026</span><span data-lang="fa">۲۰۲۶</span></dd></div>
+        <div><dt><span data-lang="en">Users</span><span data-lang="fa">کاربران</span></dt><dd><span data-lang="en">Individuals, law firms and company legal teams</span><span data-lang="fa">اشخاص، دفاتر وکالت و واحدهای حقوقی شرکت‌ها</span></dd></div>
+        <div><dt><span data-lang="en">Built with</span><span data-lang="fa">ابزارها</span></dt><dd><div class="chips"><span class="chip">Python</span><span class="chip">asyncio</span><span class="chip">Playwright</span><span class="chip">PyMuPDF</span><span class="chip">openpyxl</span><span class="chip">Next.js</span><span class="chip">Prisma</span><span class="chip">pytest</span></div></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="tldr" aria-label="{{Summary|خلاصه}}">
+  <div class="wrap">
+    <div><h2><span data-lang="en">Problem</span><span data-lang="fa">مسئله</span></h2><p><span data-lang="en">Each court filing took dozens of forms in a portal with no API, done by hand.</span><span data-lang="fa">هر ثبت پرونده یعنی ده‌ها فرم دستی در درگاهی بدون API.</span></p></div>
+    <div><h2><span data-lang="en">What I built</span><span data-lang="fa">چه ساختم</span></h2><p><span data-lang="en">A chat bot, a browser worker and an admin panel that handle the whole filing.</span><span data-lang="fa">ربات گفتگو، پردازشگر مرورگر و پنل مدیریت که کل ثبت را انجام می‌دهند.</span></p></div>
+    <div><h2><span data-lang="en">Result</span><span data-lang="fa">نتیجه</span></h2><p><span data-lang="en">Clients file from their phone, and organisations file dozens of cases from one spreadsheet.</span><span data-lang="fa">مشتری با گوشی ثبت می‌کند و سازمان‌ها ده‌ها پرونده را با یک فایل اکسل.</span></p></div>
+  </div>
+</section>
+
+<section class="stats" aria-label="{{Project in numbers|پروژه در یک نگاه}}">
+  <div class="wrap">
+    <div class="stat"><strong><span data-lang="en">30+</span><span data-lang="fa">+۳۰</span></strong><span><span data-lang="en">filing and request types automated end to end</span><span data-lang="fa">نوع دادخواست، لایحه و درخواست که کامل خودکار شده‌اند</span></span></div>
+    <div class="stat"><strong><span data-lang="en">20,405</span><span data-lang="fa">۲۰٬۴۰۵</span></strong><span><span data-lang="en">court branches matched exactly from bulk spreadsheets</span><span data-lang="fa">شعبه‌ی دادگاه که از فایل‌های اکسل دقیق شناسایی می‌شوند</span></span></div>
+    <div class="stat"><strong><span data-lang="en">240+</span><span data-lang="fa">+۲۴۰</span></strong><span><span data-lang="en">automated tests, including saved copies of real portal pages</span><span data-lang="fa">تست خودکار، از جمله روی نسخه‌های ذخیره‌شده‌ی صفحات واقعی</span></span></div>
+    <div class="stat"><strong><span data-lang="en">0</span><span data-lang="fa">۰</span></strong><span><span data-lang="en">rial difference on the reference case, against the calculator lawyers use</span><span data-lang="fa">ریال اختلاف در نمونه‌ی مرجع، نسبت به ماشین‌حساب مورد استفاده‌ی وکلا</span></span></div>
+  </div>
+</section>
+
+<!-- shots -->
+
+<section class="sec">
+  <div class="wrap">
+    <div class="story reveal">
+      <h2><span data-lang="en">The problem</span><span data-lang="fa">مسئله</span></h2>
+      <div class="story-body">
+        <p><span data-lang="en">Every filing means dozens of forms, identity inquiries and popups in a portal that has no API. Service offices did it by hand, one case at a time, and a single typo in an ID only showed up at the very last step.</span><span data-lang="fa">هر ثبت یعنی ده‌ها فرم، استعلام هویت و پنجره‌ی پاپ‌آپ در درگاهی که API ندارد. دفاتر خدمات این کار را دستی و پرونده‌به‌پرونده انجام می‌دادند و یک اشتباه تایپی در کد ملی فقط در مرحله‌ی آخر معلوم می‌شد.</span></p>
+        <p><span data-lang="en">For banks and companies filing hundreds of cases a month, this was the bottleneck.</span><span data-lang="fa">برای بانک‌ها و شرکت‌هایی که ماهانه صدها پرونده ثبت می‌کنند، همین گلوگاه اصلی بود.</span></p>
+      </div>
+    </div>
+    <div class="story reveal">
+      <h2><span data-lang="en">The approach</span><span data-lang="fa">راه‌حل</span></h2>
+      <div class="story-body">
+        <p><span data-lang="en">Two apps connected over an authenticated API. A Python bot handles the conversation, validation, payments and a single browser worker that drives the portal.</span><span data-lang="fa">دو برنامه که با یک API احرازهویت‌شده به هم وصل‌اند. یک ربات Python که گفتگو، اعتبارسنجی، پرداخت و یک پردازشگر مرورگر را اداره می‌کند و درگاه را پیش می‌برد.</span></p>
+        <p><span data-lang="en">A Next.js admin panel records every case event and shows the office its cases, payments and queue in real time.</span><span data-lang="fa">یک پنل مدیریت Next.js همه‌ی رویدادهای پرونده را ثبت می‌کند و پرونده‌ها، پرداخت‌ها و صف را به‌صورت زنده نشان می‌دهد.</span></p>
+      </div>
+    </div>
+    <div class="story reveal">
+      <h2><span data-lang="en">The outcome</span><span data-lang="fa">نتیجه</span></h2>
+      <div class="story-body">
+        <ul class="outcomes">
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span><span data-lang="en">Clients file from their phone instead of visiting an office.</span><span data-lang="fa">مشتری به‌جای مراجعه‌ی حضوری، با گوشی پرونده ثبت می‌کند.</span></span></li>
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span><span data-lang="en">Input errors are caught as they are typed, not at the last step.</span><span data-lang="fa">خطای ورودی همان لحظه گرفته می‌شود، نه در مرحله‌ی آخر.</span></span></li>
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span><span data-lang="en">Organisations file dozens of cases at once from one spreadsheet.</span><span data-lang="fa">سازمان‌ها با یک فایل اکسل ده‌ها پرونده را یک‌جا ثبت می‌کنند.</span></span></li>
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span><span data-lang="en">Requests sent after hours are queued and filed in order next morning.</span><span data-lang="fa">درخواست‌های خارج از ساعت کاری در صف می‌مانند و صبح به ترتیب ثبت می‌شوند.</span></span></li>
+        </ul>
+        <p class="note"><span data-lang="en">Code walkthrough available on request.</span><span data-lang="fa">بررسی کد در صورت درخواست امکان‌پذیر است.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap pipe-head">
+    <div>
+      <h2 class="h2"><span data-lang="en">The life of a request</span><span data-lang="fa">مسیر یک درخواست</span></h2>
+      <p class="lead"><span data-lang="en">Six steps between a client's first message and an official tracking code.</span><span data-lang="fa">شش مرحله از اولین پیام مشتری تا کد رهگیری رسمی.</span></p>
+    </div>
+    <div class="arrows">
+      <button type="button" id="prev" aria-label="{{Previous step|مرحله‌ی قبل}}"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg></button>
+      <button type="button" id="next" aria-label="{{Next step|مرحله‌ی بعد}}"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></button>
+    </div>
+  </div>
+  <div class="track" id="track" tabindex="0" aria-label="{{Steps of a request|مراحل یک درخواست}}">
+    <article class="stage"><span class="n">01</span><div><h3><span data-lang="en">Conversation</span><span data-lang="fa">گفتگو</span></h3><p><span data-lang="en">A state machine with more than 300 states guides the client through each service.</span><span data-lang="fa">یک ماشین حالت با بیش از ۳۰۰ وضعیت، مشتری را در هر خدمت قدم‌به‌قدم پیش می‌برد.</span></p></div><span class="tech">aiogram 3, FSM</span></article>
+    <article class="stage"><span class="n">02</span><div><h3><span data-lang="en">Validation</span><span data-lang="fa">اعتبارسنجی</span></h3><p><span data-lang="en">IDs are checked as they are typed. Bulk spreadsheets come back with bad cells marked in red.</span><span data-lang="fa">کد ملی هنگام تایپ بررسی می‌شود. فایل‌های اکسل گروهی با سلول‌های خطادارِ قرمز برمی‌گردند.</span></p></div><span class="tech">middleware, openpyxl</span></article>
+    <article class="stage"><span class="n">03</span><div><h3><span data-lang="en">Payment</span><span data-lang="fa">پرداخت</span></h3><p><span data-lang="en">In-chat payments and a wallet that reserves balance, then a final invoice once the real court fee is known.</span><span data-lang="fa">پرداخت داخل چت و کیف پولی که موجودی را رزرو می‌کند، و بعد فاکتور نهایی وقتی هزینه‌ی واقعی دادرسی معلوم شد.</span></p></div><span class="tech">payments API, wallet</span></article>
+    <article class="stage dots"><span class="n">04</span><div><h3><span data-lang="en">Gate</span><span data-lang="fa">دروازه</span></h3><p><span data-lang="en">A persisted queue holds jobs during off-hours and outages, and releases them in order.</span><span data-lang="fa">یک صف ماندگار کارها را در ساعات تعطیل و قطعی نگه می‌دارد و به ترتیب آزاد می‌کند.</span></p></div><span class="tech">file-backed queue</span></article>
+    <article class="stage"><span class="n">05</span><div><h3><span data-lang="en">Browser worker</span><span data-lang="fa">پردازشگر مرورگر</span></h3><p><span data-lang="en">One Playwright session fills the portal's forms. E-signatures get their own priority tab.</span><span data-lang="fa">یک نشست Playwright فرم‌های درگاه را پر می‌کند. امضای الکترونیک تب اولویت‌دار خودش را دارد.</span></p></div><span class="tech">Playwright, Chromium</span></article>
+    <article class="stage fill"><span class="n">06</span><div><h3><span data-lang="en">Output</span><span data-lang="fa">خروجی</span></h3><p><span data-lang="en">The tracking code, official right-to-left PDFs, and the final print sent automatically the next day.</span><span data-lang="fa">کد رهگیری، PDFهای رسمی راست‌به‌چپ، و نسخه‌ی نهایی که روز بعد خودکار ارسال می‌شود.</span></p></div><span class="tech">reportlab, PyMuPDF</span></article>
+  </div>
+  <div class="wrap">
+    <p class="sync"><b><span data-lang="en">Admin panel.</span><span data-lang="fa">پنل مدیریت.</span></b> <span data-lang="en">Every step posts an event to the panel, which tracks cases, payments, credit, profit and the conversion funnel, and can message clients directly.</span><span data-lang="fa">هر مرحله یک رویداد به پنل می‌فرستد. پنل پرونده‌ها، پرداخت‌ها، اعتبار، سود و قیف تبدیل را دنبال می‌کند و می‌تواند مستقیم به مشتری پیام بدهد.</span></p>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap demo">
+    <div class="demo-copy reveal">
+      <h2 class="h2"><span data-lang="en">Try one of the checks</span><span data-lang="fa">یکی از بررسی‌ها را امتحان کنید</span></h2>
+      <p><span data-lang="en">The last digit of an Iranian national ID is calculated from the first nine. The bot uses this to catch typos before anything reaches the court system.</span><span data-lang="fa">رقم آخر کد ملی از ۹ رقم اول محاسبه می‌شود. ربات با همین قاعده خطای تایپی را پیش از رسیدن به سامانه‌ی قضایی می‌گیرد.</span></p>
+    </div>
+    <form class="check reveal" id="idcheck" aria-labelledby="ck-title" novalidate>
+      <div class="check-head">
+        <strong id="ck-title"><span data-lang="en">Try the ID check my bot runs on every message</span><span data-lang="fa">بررسی کد ملی را امتحان کنید؛ ربات این کار را روی هر پیام انجام می‌دهد</span></strong>
+        <span><span data-lang="en">Typos are caught as they are typed, before anything reaches the court system.</span><span data-lang="fa">خطای تایپی همان لحظه گرفته می‌شود، پیش از آنکه چیزی به سامانه‌ی قضایی برسد.</span></span>
+      </div>
+      <div class="field">
+        <label for="nid"><span data-lang="en">National ID number</span><span data-lang="fa">شماره‌ی کد ملی</span></label>
+        <input class="big-input" id="nid" name="nid" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" maxlength="10" value="1234567891" aria-describedby="verdict">
+      </div>
+      <div class="digits" id="digits" aria-hidden="true"></div>
+      <p class="math" id="math" aria-hidden="true"></p>
+      <p class="verdict" id="verdict" role="status" aria-live="polite"></p>
+      <div class="check-foot">
+        <div class="btns">
+          <button type="button" class="chipbtn" id="typo"><span data-lang="en">Add a typo</span><span data-lang="fa">یک رقم را عوض کن</span></button>
+          <button type="button" class="chipbtn" id="reset"><span data-lang="en">Reset</span><span data-lang="fa">بازنشانی</span></button>
+        </div>
+        <small><span data-lang="en">Example number. Runs only in your browser.</span><span data-lang="fa">عدد نمونه است و فقط در مرورگر شما اجرا می‌شود.</span></small>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h2"><span data-lang="en">The hard parts</span><span data-lang="fa">بخش‌های سخت کار</span></h2>
+    <p class="lead" style="margin-top:16px"><span data-lang="en">Automation is easy until the page changes, the session drops or an upload fails halfway.</span><span data-lang="fa">اتوماسیون تا وقتی ساده است که صفحه تغییر نکند، نشست قطع نشود و بارگذاری نیمه‌کاره نماند.</span></p>
+    <div class="bento">
+      <article class="cell wide dots reveal">
+        <h3><span data-lang="en">A portal with no API</span><span data-lang="fa">درگاهی که API ندارد</span></h3>
+        <p><span data-lang="en">Popups, repeated loading bars and forced logouts are routine. A central decision table maps each known popup to retry, ask the client to correct, or alert the admin. After a forced logout the bot logs back in and resumes the same step without deleting any work.</span><span data-lang="fa">پاپ‌آپ، نوارهای بارگذاری تکراری و خروج اجباری اتفاق روزمره‌اند. یک جدول تصمیم مرکزی برای هر پاپ‌آپ مشخص می‌کند که باید دوباره تلاش کرد، از مشتری اصلاح خواست یا به مدیر هشدار داد. بعد از خروج اجباری، ربات دوباره وارد می‌شود و همان مرحله را بدون پاک کردن کار ادامه می‌دهد.</span></p>
+      </article>
+      <article class="cell reveal">
+        <h3><span data-lang="en">One browser, many clients</span><span data-lang="fa">یک مرورگر، مشتریان متعدد</span></h3>
+        <p><span data-lang="en">Jobs share one queue and are filed in order. When a job waits on a client, it keeps its tab and the worker moves on in a new one.</span><span data-lang="fa">همه‌ی کارها در یک صف و به ترتیب ثبت می‌شوند. وقتی کاری منتظر مشتری است، تبش را نگه می‌دارد و پردازشگر در تب تازه‌ای ادامه می‌دهد.</span></p>
+      </article>
+      <article class="cell tint reveal">
+        <h3><span data-lang="en">Batches that survive a restart</span><span data-lang="fa">دسته‌هایی که با ری‌استارت از بین نمی‌روند</span></h3>
+        <p><span data-lang="en">Each spreadsheet row has a unique key, so a restart does not file the same case again, and the batch ends with a report.</span><span data-lang="fa">هر سطر اکسل کلید یکتا دارد، پس با ری‌استارت همان پرونده دوباره ثبت نمی‌شود و در پایان گزارش دسته ارسال می‌شود.</span></p>
+      </article>
+      <article class="cell wide fill reveal">
+        <p class="big ltr"><span data-lang="en">1,288,925,398<small>rials</small></span><span data-lang="fa">۱٬۲۸۸٬۹۲۵٬۳۹۸<small>ریال</small></span></p>
+        <h3><span data-lang="en">Correct to the rial</span><span data-lang="fa">دقیق تا ریال</span></h3>
+        <p><span data-lang="en">Late-payment damages follow the central bank's price index. Each month the system downloads the newest PDF report, parses it and links new months into the series. On the reference case it matches the calculator lawyers use exactly.</span><span data-lang="fa">خسارت تأخیر تأدیه بر اساس شاخص قیمت بانک مرکزی محاسبه می‌شود. سامانه هر ماه جدیدترین گزارش PDF را دانلود و استخراج می‌کند و ماه‌های جدید را به سری قبلی وصل می‌کند. نتیجه در نمونه‌ی مرجع دقیقاً با ماشین‌حسابی که وکلا استفاده می‌کنند یکی است.</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="updates" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h2"><span data-lang="en">Three problems from real use</span><span data-lang="fa">سه مشکل از استفاده‌ی واقعی</span></h2>
+    <p class="lead" style="margin-top:16px"><span data-lang="en">What went wrong in practice, and what changed.</span><span data-lang="fa">چه چیزی در عمل درست کار نکرد و چه تغییری کرد.</span></p>
+    <ul class="fixes">
+      <li class="fix reveal"><span class="area"><span data-lang="en">Queue</span><span data-lang="fa">صف</span></span><dl><dt><span data-lang="en">Problem</span><span data-lang="fa">مشکل</span></dt><dd class="p"><span data-lang="en">A bot restart could lose submission jobs that were waiting in the queue.</span><span data-lang="fa">ری‌استارت ربات ممکن بود کارهای ثبتِ منتظر در صف را از بین ببرد.</span></dd><dt><span data-lang="en">Fix</span><span data-lang="fa">راه‌حل</span></dt><dd class="f"><span data-lang="en">Queued jobs are journaled to disk and re-queued automatically after a restart.</span><span data-lang="fa">کارهای صف روی دیسک ثبت می‌شوند و بعد از ری‌استارت خودکار به صف برمی‌گردند.</span></dd></dl></li>
+      <li class="fix reveal"><span class="area"><span data-lang="en">Attachments</span><span data-lang="fa">منضمات</span></span><dl><dt><span data-lang="en">Problem</span><span data-lang="fa">مشکل</span></dt><dd class="p"><span data-lang="en">"Apply all" was reported as failed even when every attachment had been saved.</span><span data-lang="fa">«تأیید همه» حتی وقتی همه‌ی منضمات ذخیره شده بود، ناموفق گزارش می‌شد.</span></dd><dt><span data-lang="en">Fix</span><span data-lang="fa">راه‌حل</span></dt><dd class="f"><span data-lang="en">A retry with no alerts and all expected attachments on the page now counts as success. The "service delay" popup triggers a retry instead of a failure.</span><span data-lang="fa">تلاش مجددی که هیچ هشداری ندهد و همه‌ی منضمات مورد انتظار را نشان دهد، موفق حساب می‌شود. پاپ‌آپ «تأخیر در اجرای سرویس» باعث تلاش مجدد می‌شود، نه شکست.</span></dd></dl></li>
+      <li class="fix reveal"><span class="area"><span data-lang="en">Signatures</span><span data-lang="fa">امضا</span></span><dl><dt><span data-lang="en">Problem</span><span data-lang="fa">مشکل</span></dt><dd class="p"><span data-lang="en">A failed e-signature sent the client to manual follow-up, and a concurrent-login popup broke the step.</span><span data-lang="fa">امضای الکترونیک ناموفق، مشتری را به پیگیری دستی می‌فرستاد و پاپ‌آپ ورود هم‌زمان، مرحله را خراب می‌کرد.</span></dd><dt><span data-lang="en">Fix</span><span data-lang="fa">راه‌حل</span></dt><dd class="f"><span data-lang="en">The re-sign request reopens automatically after 20 minutes, and the concurrent-login popup triggers an admin re-login first.</span><span data-lang="fa">درخواست امضای دوباره بعد از ۲۰ دقیقه خودکار فعال می‌شود و پاپ‌آپ ورود هم‌زمان، ابتدا ورود دوباره‌ی مدیر را فعال می‌کند.</span></dd></dl></li>
+    </ul>
+  </div>
+</section>
+
+<section style="padding-bottom:clamp(56px,8vw,96px)">
+  <div class="wrap">
+    <a class="next" href="regional-value.html">
+      <div><small><span data-lang="en">Next project</span><span data-lang="fa">پروژه‌ی بعدی</span></small><strong><span data-lang="en">Regional property value, from a pin on the map</span><span data-lang="fa">ارزش منطقه‌ای ملک، با یک نقطه روی نقشه</span></strong></div>
+      <span class="go"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></span>
+    </a>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <p class="eyebrow"><span data-lang="en">Contact</span><span data-lang="fa">تماس</span></p>
+        <h2><span data-lang="en">Have a process that still runs on copy and paste?</span><span data-lang="fa">فرایندی دارید که هنوز با کپی و پیست انجام می‌شود؟</span></h2>
+        <p class="lead"><span data-lang="en">I'm open to projects and full-time remote roles, with clients in Iran and abroad. Describe the process in a few lines, and I will tell you whether it can be automated and how.</span><span data-lang="fa">برای پروژه و همکاری تمام‌وقت دورکاری، با مشتریان داخل و خارج از ایران آماده‌ام. فرایندتان را در چند خط بنویسید تا بگویم آیا می‌شود خودکارش کرد و چطور.</span></p>
+      </div>
+      <div class="reach">
+        <span class="mail"><a href="mailto:hadimhm79@gmail.com" id="email">hadimhm79@gmail.com</a><button type="button" data-copy="email"><span data-copy-label>{{Copy|کپی}}</span></button></span>
+        <a class="out" href="tel:+989135229895"><span data-lang="en"><bdi dir="ltr">+98 913 522 9895</bdi></span><span data-lang="fa"><bdi dir="ltr">۰۹۱۳ ۵۲۲ ۹۸۹۵</bdi></span></a>
+        <a class="out" href="https://www.linkedin.com/in/hadi-montazeran-4b4931239" target="_blank" rel="noopener"><span data-lang="en">LinkedIn</span><span data-lang="fa">لینکدین</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span><span data-lang="en">© 2026 Hadi Montazeran</span><span data-lang="fa">© ۲۰۲۶ هادی منتظران</span></span>
+    <span><span data-lang="en">Project details are generalised. No client data is shown.</span><span data-lang="fa">جزئیات پروژه‌ها به‌صورت کلی آمده و هیچ اطلاعاتی از مشتریان نمایش داده نشده است.</span></span>
+  </div>
+</footer>
+<script src="@assets/site.js"></script>
+</body>
+</html>
