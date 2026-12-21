@@ -1,5 +1,22 @@
 {
   "home_video": null,
-  "judicial-efiling": [],
-  "regional-value": []
+  "judicial-efiling": [
+    {
+      "file": "bot-menu.webp",
+      "en": "The bot's service menu in the messaging app: inquiries, petitions, legal notices, appeals and legal calculators",
+      "fa": "منوی خدمات ربات در پیام‌رسان بله: استعلام، دادخواست، اظهارنامه، لایحه، دعاوی اعتراضی و محاسبات حقوقی"
+    }
+  ],
+  "regional-value": [
+    {
+      "file": "report-1.webp",
+      "en": "First page of the PDF report: property details, ownership share and total value. Address and tracking code removed.",
+      "fa": "صفحه‌ی اول گزارش PDF: مشخصات ملک، سهم مالکانه و ارزش کل. آدرس و کد رهگیری حذف شده است."
+    },
+    {
+      "file": "report-2.webp",
+      "en": "Second page: every step of the calculation and the rules applied",
+      "fa": "صفحه‌ی دوم: محاسبه‌ی گام‌به‌گام و ضوابط اعمال‌شده"
+    }
+  ]
 }
