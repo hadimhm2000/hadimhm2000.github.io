@@ -41,5 +41,12 @@
       "en": "Team chat between production and maintenance",
       "fa": "گفتگوی تولید و نگهداری"
     }
+  ],
+  "legal-automation": [
+    {
+      "file": "notices-bot.webp",
+      "en": "The bot prompts the client at 8:00 and 18:00, and one tap starts the check. The menu below opens notices, cases, appointments and reminders.",
+      "fa": "ربات ساعت ۸ و ۱۸ خبر می‌دهد و بررسی با یک دکمه شروع می‌شود. منوی پایین: ابلاغیه‌ها، پرونده، نوبت قضایی و یادآوری‌ها."
+    }
   ]
 }
