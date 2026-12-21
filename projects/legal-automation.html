@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Court notice and case tracking bot · Hadi Montazeran</title>
+<meta name="description" content="Case study: a bot that checks court notices, sends the printable PDF, reads hearing dates and reminds the client.">
+<link rel="canonical" href="https://hadimhm2000.github.io/projects/legal-automation.html">
+<link rel="alternate" hreflang="en" href="https://hadimhm2000.github.io/projects/legal-automation.html">
+<link rel="alternate" hreflang="fa" href="https://hadimhm2000.github.io/fa/projects/legal-automation.html">
+<link rel="alternate" hreflang="x-default" href="https://hadimhm2000.github.io/projects/legal-automation.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Court notice and case tracking bot · Hadi Montazeran">
+<meta property="og:description" content="Case study: a bot that checks court notices, sends the printable PDF, reads hearing dates and reminds the client.">
+<meta property="og:url" content="https://hadimhm2000.github.io/projects/legal-automation.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://hadimhm2000.github.io/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><i aria-hidden="true"></i><span class="full">Hadi Montazeran</span><span class="short">Hadi M.</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="../index.html#work" aria-current="page">Projects</a>
+      <a href="../about.html">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="langlink" id="langlink" href="../fa/projects/legal-automation.html" hreflang="fa" lang="fa">فارسی</a>
+  </div>
+</header>
+<div id="sentinel" style="position:absolute;top:0;height:8px;width:1px" aria-hidden="true"></div>
+<main id="main">
+<section class="phero">
+  <div class="wrap">
+    <a class="crumb" href="../index.html#work"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg>All projects</a>
+    <div class="phero-grid">
+      <div>
+        <p class="inuse rise">Available inside the main legal services bot</p>
+        <h1 class="rise">Court notices and case tracking, without checking the portal</h1>
+        <p class="lead rise d1">The client signs in with their own details inside the chat. The bot checks the notice and case portals, sends the documents as PDF, and keeps track of hearings and deadlines.</p>
+      </div>
+      <dl class="facts rise d2">
+        <div><dt>Role</dt><dd>Product, design and delivery</dd></div>
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Users</dt><dd>Individuals, lawyers and organisations</dd></div>
+        <div><dt>Built with</dt><dd><div class="chips"><span class="chip">Python</span><span class="chip">aiogram 3</span><span class="chip">Playwright</span><span class="chip">SQLite</span><span class="chip">FastAPI</span><span class="chip">reportlab</span><span class="chip">pytest</span></div></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="tldr" aria-label="Summary">
+  <div class="wrap">
+    <div><h2>Problem</h2><p>A missed court notice can mean a missed deadline, and checking the portals by hand is easy to forget.</p></div>
+    <div><h2>What I built</h2><p>A bot that opens the portals with the client, collects what is new and turns dates into reminders.</p></div>
+    <div><h2>Result</h2><p>Notices, case history and hearing dates arrive in one chat, with the official PDF attached.</p></div>
+  </div>
+</section>
+
+<section class="stats" aria-label="Project in numbers">
+  <div class="wrap">
+    <div class="stat"><strong>2</strong><span>scheduled notice checks a day, at 8:00 and 18:00</span></div>
+    <div class="stat"><strong>5</strong><span>judicial appointments can be booked in one request</span></div>
+    <div class="stat"><strong>173</strong><span>automated tests, including the full sign-in and notice flows</span></div>
+    <div class="stat"><strong>0</strong><span>sign-in details saved to disk</span></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="story reveal">
+      <h2>The problem</h2>
+      <div class="story-body">
+        <p>Notices, case progress and appointments sit in separate portals, each behind a personal sign-in with a one-time code. Lawyers with many cases repeat the same steps every day.</p>
+      </div>
+    </div>
+    <div class="story reveal">
+      <h2>The approach</h2>
+      <div class="story-body">
+        <p>The browser session and the conversation run together: when the portal asks for a code or a captcha, the bot passes the question to the client and continues with the answer.</p>
+        <p>A separate web panel gives the office invoices, subscriptions, support messages and error reports.</p>
+      </div>
+    </div>
+    <div class="story reveal">
+      <h2>What it does</h2>
+      <div class="story-body">
+        <ul class="outcomes">
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Sends new notices with their printable PDF and attachments.</span></li>
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Reads the hearing date from the notice and reminds the client two days and one day before.</span></li>
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Prints current, closed or all cases, with the history of each one.</span></li>
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Books judicial appointments, one or several at a time.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h2">The hard parts</h2>
+    <div class="bento">
+      <article class="cell wide dots reveal">
+        <h3>Sign-in details stay in memory</h3>
+        <p>The ID number, password and one-time code are held in memory for that job only and wiped when it ends, whether it succeeds, fails or is cancelled. They never appear in logs or error reports.</p>
+      </article>
+      <article class="cell  reveal">
+        <h3>Many users, one server</h3>
+        <p>Jobs share one browser, each in an isolated session. The rest wait in a queue that shows their position.</p>
+      </article>
+      <article class="cell tint reveal">
+        <h3>When the portal is down</h3>
+        <p>The bot waits, reloads once, then tells the client plainly that the portal is unavailable and when to try again.</p>
+      </article>
+      <article class="cell wide reveal">
+        <h3>Every error names its step</h3>
+        <p>Each stage has its own code. When something fails, the admin sees which step it was, what it was doing and the likely cause, without the values the client typed.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section style="padding-bottom:clamp(56px,8vw,96px)">
+  <div class="wrap">
+    <a class="next" href="factory-cwm.html">
+      <div><small>Next project</small><strong>Factory requests and handovers, without paper</strong></div>
+      <span class="go"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></span>
+    </a>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Have a process that still runs on copy and paste?</h2>
+        <p class="lead">I'm open to projects and full-time remote roles, with clients in Iran and abroad. Describe the process in a few lines, and I will tell you whether it can be automated and how.</p>
+      </div>
+      <div class="reach">
+        <span class="mail"><a href="mailto:hadimhm79@gmail.com" id="email">hadimhm79@gmail.com</a><button type="button" data-copy="email"><span data-copy-label>Copy</span></button></span>
+        <a class="out" href="tel:+989135229895"><bdi dir="ltr">+98 913 522 9895</bdi></a>
+        <a class="out" href="https://www.linkedin.com/in/hadi-montazeran-4b4931239" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Hadi Montazeran</span>
+    <span>Project details are generalised. No client data is shown.</span>
+  </div>
+</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

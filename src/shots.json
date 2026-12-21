@@ -18,5 +18,28 @@
       "en": "Second page: every step of the calculation and the rules applied",
       "fa": "صفحه‌ی دوم: محاسبه‌ی گام‌به‌گام و ضوابط اعمال‌شده"
     }
+  ],
+  "factory-cwm": [
+    {
+      "file": "factory-dashboard.webp",
+      "wide": true,
+      "en": "The supervisor's dashboard: approvals, overdue work and updates. All names and records are sample data.",
+      "fa": "داشبورد سرپرست: تأییدها، کارهای عقب‌افتاده و تازه‌ها. همه‌ی نام‌ها و موارد، داده‌ی نمونه است."
+    },
+    {
+      "file": "factory-home.webp",
+      "en": "The operator's home screen",
+      "fa": "صفحه‌ی اصلی اپراتور"
+    },
+    {
+      "file": "factory-tasks.webp",
+      "en": "Tasks assigned to a mechanic",
+      "fa": "کارهای واگذارشده به مکانیک"
+    },
+    {
+      "file": "factory-chat.webp",
+      "en": "Team chat between production and maintenance",
+      "fa": "گفتگوی تولید و نگهداری"
+    }
   ]
 }

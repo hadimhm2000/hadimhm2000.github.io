@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ربات پیگیری ابلاغیه و پرونده · هادی منتظران</title>
+<meta name="description" content="نمونه‌کار: رباتی که ابلاغیه‌های قضایی را بررسی می‌کند، نسخه‌ی PDF را می‌فرستد و جلسه‌ها را یادآوری می‌کند.">
+<link rel="canonical" href="https://hadimhm2000.github.io/fa/projects/legal-automation.html">
+<link rel="alternate" hreflang="en" href="https://hadimhm2000.github.io/projects/legal-automation.html">
+<link rel="alternate" hreflang="fa" href="https://hadimhm2000.github.io/fa/projects/legal-automation.html">
+<link rel="alternate" hreflang="x-default" href="https://hadimhm2000.github.io/projects/legal-automation.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ربات پیگیری ابلاغیه و پرونده · هادی منتظران">
+<meta property="og:description" content="نمونه‌کار: رباتی که ابلاغیه‌های قضایی را بررسی می‌کند، نسخه‌ی PDF را می‌فرستد و جلسه‌ها را یادآوری می‌کند.">
+<meta property="og:url" content="https://hadimhm2000.github.io/fa/projects/legal-automation.html">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:image" content="https://hadimhm2000.github.io/assets/og-fa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">رفتن به محتوا</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><i aria-hidden="true"></i><span class="full">هادی منتظران</span><span class="short">منتظران</span></a>
+    <nav class="links" aria-label="منوی اصلی">
+      <a href="../index.html#work" aria-current="page">پروژه‌ها</a>
+      <a href="../about.html">درباره</a>
+      <a href="#contact">تماس</a>
+    </nav>
+    <a class="langlink" id="langlink" href="../../projects/legal-automation.html" hreflang="en" lang="en">English</a>
+  </div>
+</header>
+<div id="sentinel" style="position:absolute;top:0;height:8px;width:1px" aria-hidden="true"></div>
+<main id="main">
+<section class="phero">
+  <div class="wrap">
+    <a class="crumb" href="../index.html#work"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg>همه‌ی پروژه‌ها</a>
+    <div class="phero-grid">
+      <div>
+        <p class="inuse rise">در دسترس از داخل ربات اصلی خدمات حقوقی</p>
+        <h1 class="rise">پیگیری ابلاغیه و پرونده، بدون سر زدن به سامانه</h1>
+        <p class="lead rise d1">کاربر با اطلاعات خودش و داخل گفتگو وارد می‌شود. ربات سامانه‌ی ابلاغ و اطلاع‌رسانی پرونده را بررسی می‌کند، اسناد را به‌صورت PDF می‌فرستد و جلسه‌ها و مهلت‌ها را پیگیری می‌کند.</p>
+      </div>
+      <dl class="facts rise d2">
+        <div><dt>نقش</dt><dd>تعریف محصول، طراحی و تحویل</dd></div>
+        <div><dt>سال</dt><dd>۲۰۲۶</dd></div>
+        <div><dt>کاربران</dt><dd>اشخاص، وکلا و سازمان‌ها</dd></div>
+        <div><dt>ابزارها</dt><dd><div class="chips"><span class="chip">Python</span><span class="chip">aiogram 3</span><span class="chip">Playwright</span><span class="chip">SQLite</span><span class="chip">FastAPI</span><span class="chip">reportlab</span><span class="chip">pytest</span></div></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="tldr" aria-label="خلاصه">
+  <div class="wrap">
+    <div><h2>مسئله</h2><p>ندیدن یک ابلاغیه یعنی از دست رفتن مهلت، و سر زدن دستی به سامانه‌ها راحت فراموش می‌شود.</p></div>
+    <div><h2>چه ساختم</h2><p>رباتی که همراه کاربر وارد سامانه‌ها می‌شود، موارد جدید را جمع می‌کند و تاریخ‌ها را به یادآوری تبدیل می‌کند.</p></div>
+    <div><h2>نتیجه</h2><p>ابلاغیه، روند پرونده و تاریخ جلسه در یک گفتگو می‌رسد، همراه با PDF رسمی.</p></div>
+  </div>
+</section>
+
+<section class="stats" aria-label="پروژه در یک نگاه">
+  <div class="wrap">
+    <div class="stat"><strong>۲</strong><span>نوبت بررسی ابلاغیه در روز، ساعت ۸ و ۱۸</span></div>
+    <div class="stat"><strong>۵</strong><span>نوبت قضایی در یک درخواست قابل ثبت است</span></div>
+    <div class="stat"><strong>۱۷۳</strong><span>تست خودکار، شامل مسیر کامل ورود و ابلاغیه</span></div>
+    <div class="stat"><strong>۰</strong><span>مورد از اطلاعات ورود روی دیسک ذخیره می‌شود</span></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="story reveal">
+      <h2>مسئله</h2>
+      <div class="story-body">
+        <p>ابلاغیه، روند پرونده و نوبت‌دهی در سامانه‌های جداگانه‌اند و هر کدام ورود شخصی با رمز یک‌بارمصرف دارند. وکیلی که پرونده‌های زیادی دارد هر روز همین مراحل را تکرار می‌کند.</p>
+      </div>
+    </div>
+    <div class="story reveal">
+      <h2>راه‌حل</h2>
+      <div class="story-body">
+        <p>نشست مرورگر و گفتگو با هم پیش می‌روند: وقتی سامانه رمز یا کپچا می‌خواهد، ربات همان را از خود کاربر می‌پرسد و با پاسخ او ادامه می‌دهد.</p>
+        <p>یک پنل وب جداگانه فاکتورها، اشتراک‌ها، پیام‌های پشتیبانی و گزارش خطا را در اختیار دفتر می‌گذارد.</p>
+      </div>
+    </div>
+    <div class="story reveal">
+      <h2>چه می‌کند</h2>
+      <div class="story-body">
+        <ul class="outcomes">
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>ابلاغیه‌های جدید را با نسخه‌ی چاپی PDF و پیوست‌ها می‌فرستد.</span></li>
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>تاریخ جلسه را از متن ابلاغیه می‌خواند و ۲ روز و ۱ روز قبل یادآوری می‌کند.</span></li>
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>پرونده‌های جاری، مختومه یا همه را همراه با روند هر کدام چاپ می‌کند.</span></li>
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>نوبت قضایی را تکی یا چندتایی ثبت می‌کند.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h2">بخش‌های سخت کار</h2>
+    <div class="bento">
+      <article class="cell wide dots reveal">
+        <h3>اطلاعات ورود فقط در حافظه می‌ماند</h3>
+        <p>کد ملی، رمز و رمز یک‌بارمصرف فقط برای همان کار در حافظه می‌ماند و با پایان آن پاک می‌شود؛ چه موفق باشد، چه خطا بدهد و چه لغو شود. این اطلاعات در لاگ و گزارش خطا هم نمی‌آید.</p>
+      </article>
+      <article class="cell  reveal">
+        <h3>کاربران زیاد، یک سرور</h3>
+        <p>همه‌ی کارها یک مرورگر مشترک دارند، هر کدام با نشست جدا. بقیه در صفی می‌مانند که جایگاهشان را نشان می‌دهد.</p>
+      </article>
+      <article class="cell tint reveal">
+        <h3>وقتی سامانه قطع است</h3>
+        <p>ربات صبر می‌کند، یک بار صفحه را تازه می‌کند و بعد روشن می‌گوید سامانه قطع است و چه زمانی دوباره امتحان کنند.</p>
+      </article>
+      <article class="cell wide reveal">
+        <h3>هر خطا مرحله‌اش را می‌گوید</h3>
+        <p>هر مرحله کد خودش را دارد. وقتی خطایی رخ می‌دهد، مدیر می‌بیند کدام مرحله بوده، چه کاری انجام می‌داده و علت احتمالی چیست؛ بدون مقادیری که کاربر وارد کرده.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section style="padding-bottom:clamp(56px,8vw,96px)">
+  <div class="wrap">
+    <a class="next" href="factory-cwm.html">
+      <div><small>پروژه‌ی بعدی</small><strong>درخواست و تحویل کار در کارخانه، بدون کاغذ</strong></div>
+      <span class="go"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></span>
+    </a>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <p class="eyebrow">تماس</p>
+        <h2>فرایندی دارید که هنوز با کپی و پیست انجام می‌شود؟</h2>
+        <p class="lead">برای پروژه و همکاری تمام‌وقت دورکاری، با مشتریان داخل و خارج از ایران آماده‌ام. فرایندتان را در چند خط بنویسید تا بگویم آیا می‌شود خودکارش کرد و چطور.</p>
+      </div>
+      <div class="reach">
+        <span class="mail"><a href="mailto:hadimhm79@gmail.com" id="email">hadimhm79@gmail.com</a><button type="button" data-copy="email"><span data-copy-label>کپی</span></button></span>
+        <a class="out" href="tel:+989135229895"><bdi dir="ltr">۰۹۱۳ ۵۲۲ ۹۸۹۵</bdi></a>
+        <a class="out" href="https://www.linkedin.com/in/hadi-montazeran-4b4931239" target="_blank" rel="noopener">لینکدین</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span>© ۲۰۲۶ هادی منتظران</span>
+    <span>جزئیات پروژه‌ها به‌صورت کلی آمده و هیچ اطلاعاتی از مشتریان نمایش داده نشده است.</span>
+  </div>
+</footer>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

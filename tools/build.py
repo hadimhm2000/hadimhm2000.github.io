@@ -16,7 +16,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
 SITE = "https://hadimhm2000.github.io/"
-PAGES = ["index.html", "about.html", "projects/judicial-efiling.html", "projects/regional-value.html"]
+PAGES = ["index.html", "about.html", "projects/judicial-efiling.html", "projects/regional-value.html",
+         "projects/legal-automation.html", "projects/factory-cwm.html"]
 SHOTS = json.loads((SRC / "shots.json").read_text(encoding="utf-8"))
 
 
@@ -61,7 +62,7 @@ def gallery(page, lang):
     items = SHOTS.get(Path(page).stem) or []
     if not items:
         return ""
-    figs = "".join(f'\n      <figure><img src="@assets/shots/{escape(i["file"])}" alt="{escape(i[lang])}" loading="lazy">'
+    figs = "".join(f'\n      <figure{" class=wide" if i.get("wide") else ""}><img src="@assets/shots/{escape(i["file"])}" alt="{escape(i[lang])}" loading="lazy">'
                    f"<figcaption>{escape(i[lang])}</figcaption></figure>" for i in items)
     head = "See it working" if lang == "en" else "نمونه‌ی واقعی کار"
     return (f'<section class="sec" id="screens" style="padding-bottom:0">\n  <div class="wrap">\n    <h2 class="h2">{head}</h2>'

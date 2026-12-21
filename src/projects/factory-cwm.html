@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="{{en|fa}}" dir="{{ltr|rtl}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{CWM, a factory work app · Hadi Montazeran|CWM، سامانه‌ی کار کارخانه · هادی منتظران}}</title>
+<meta name="description" content="{{Case study: a mobile-first web app for factory requests, approvals, shift handovers, messaging, forms and official letters.|نمونه‌کار: سامانه‌ی موبایل‌محور برای درخواست، تأیید، تحویل شیفت، پیام‌رسان، فرم و نامه‌ی اداری در کارخانه.}}">
+<!-- seo -->
+<link rel="icon" href="@assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="@assets/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main"><span data-lang="en">Skip to content</span><span data-lang="fa">رفتن به محتوا</span></a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><i aria-hidden="true"></i><span class="full"><span data-lang="en">Hadi Montazeran</span><span data-lang="fa">هادی منتظران</span></span><span class="short"><span data-lang="en">Hadi M.</span><span data-lang="fa">منتظران</span></span></a>
+    <nav class="links" aria-label="{{Main|منوی اصلی}}">
+      <a href="../index.html#work" aria-current="page"><span data-lang="en">Projects</span><span data-lang="fa">پروژه‌ها</span></a>
+      <a href="../about.html"><span data-lang="en">About</span><span data-lang="fa">درباره</span></a>
+      <a href="#contact"><span data-lang="en">Contact</span><span data-lang="fa">تماس</span></a>
+    </nav>
+    <a class="langlink" id="langlink" href="@other" hreflang="{{fa|en}}" lang="{{fa|en}}">{{فارسی|English}}</a>
+  </div>
+</header>
+<div id="sentinel" style="position:absolute;top:0;height:8px;width:1px" aria-hidden="true"></div>
+<main id="main">
+<section class="phero">
+  <div class="wrap">
+    <a class="crumb" href="../index.html#work"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg><span data-lang="en">All projects</span><span data-lang="fa">همه‌ی پروژه‌ها</span></a>
+    <div class="phero-grid">
+      <div>
+        <p class="inuse rise"><span data-lang="en">Built, ready for a pilot</span><span data-lang="fa">ساخته‌شده، آماده‌ی اجرای آزمایشی</span></p>
+        <h1 class="rise"><span data-lang="en">Factory requests and handovers, without paper</span><span data-lang="fa">درخواست و تحویل کار در کارخانه، بدون کاغذ</span></h1>
+        <p class="lead rise d1"><span data-lang="en">CWM is an installable web app that connects the people on the factory floor with their supervisors and managers: requests, approvals, tasks, shift handover, messages, forms and letters in one place.</span><span data-lang="fa">CWM یک برنامه‌ی وب قابل نصب است که کارکنان خط تولید را به سرپرست و مدیر وصل می‌کند: درخواست، تأیید، کارها، تحویل شیفت، پیام، فرم و نامه در یک جا.</span></p>
+      </div>
+      <dl class="facts rise d2">
+        <div><dt><span data-lang="en">Role</span><span data-lang="fa">نقش</span></dt><dd><span data-lang="en">Product, design and delivery</span><span data-lang="fa">تعریف محصول، طراحی و تحویل</span></dd></div>
+        <div><dt><span data-lang="en">Year</span><span data-lang="fa">سال</span></dt><dd><span data-lang="en">2026</span><span data-lang="fa">۲۰۲۶</span></dd></div>
+        <div><dt><span data-lang="en">For</span><span data-lang="fa">برای</span></dt><dd><span data-lang="en">Factories and workshops, from operator to CEO</span><span data-lang="fa">کارخانه و کارگاه، از اپراتور تا مدیرعامل</span></dd></div>
+        <div><dt><span data-lang="en">Built with</span><span data-lang="fa">ابزارها</span></dt><dd><div class="chips"><span class="chip">Python</span><span class="chip">Django 5</span><span class="chip">PostgreSQL</span><span class="chip">Channels</span><span class="chip">Celery</span><span class="chip">Redis</span><span class="chip">HTMX</span><span class="chip">PWA</span></div></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="tldr" aria-label="{{Summary|خلاصه}}">
+  <div class="wrap">
+    <div><h2><span data-lang="en">Problem</span><span data-lang="fa">مسئله</span></h2><p><span data-lang="en">Repair requests, approvals and shift notes travel on paper or by word of mouth, and get lost.</span><span data-lang="fa">درخواست تعمیر، تأیید و گزارش شیفت روی کاغذ یا شفاهی جابه‌جا می‌شود و گم می‌شود.</span></p></div>
+    <div><h2><span data-lang="en">What I built</span><span data-lang="fa">چه ساختم</span></h2><p><span data-lang="en">One app where each role sees its own buttons, tasks and approvals.</span><span data-lang="fa">یک برنامه که هر نقش در آن دکمه‌ها، کارها و تأییدهای خودش را می‌بیند.</span></p></div>
+    <div><h2><span data-lang="en">Result</span><span data-lang="fa">نتیجه</span></h2><p><span data-lang="en">A complete system, ready to be tried in a real factory.</span><span data-lang="fa">سامانه‌ای کامل که آماده‌ی آزمایش در یک کارخانه‌ی واقعی است.</span></p></div>
+  </div>
+</section>
+
+<section class="stats" aria-label="{{Project in numbers|پروژه در یک نگاه}}">
+  <div class="wrap">
+    <div class="stat"><strong><span data-lang="en">3</span><span data-lang="fa">۳</span></strong><span><span data-lang="en">taps to file a request from the home screen</span><span data-lang="fa">ضربه برای ثبت درخواست از صفحه‌ی اصلی</span></span></div>
+    <div class="stat"><strong><span data-lang="en">103</span><span data-lang="fa">۱۰۳</span></strong><span><span data-lang="en">posts in the sample tile-factory organisation chart</span><span data-lang="fa">پست در نمودار سازمانی نمونه‌ی کارخانه‌ی کاشی</span></span></div>
+    <div class="stat"><strong><span data-lang="en">490+</span><span data-lang="fa">+۴۹۰</span></strong><span><span data-lang="en">automated tests, run against a real PostgreSQL database</span><span data-lang="fa">تست خودکار، روی پایگاه داده‌ی واقعی PostgreSQL</span></span></div>
+    <div class="stat"><strong><span data-lang="en">29k</span><span data-lang="fa">۲۹ هزار</span></strong><span><span data-lang="en">lines of Python, tests not included</span><span data-lang="fa">خط کد Python، بدون احتساب تست‌ها</span></span></div>
+  </div>
+</section>
+
+<!-- shots -->
+<section class="sec">
+  <div class="wrap">
+    <div class="story reveal">
+      <h2><span data-lang="en">The problem</span><span data-lang="fa">مسئله</span></h2>
+      <div class="story-body">
+        <p><span data-lang="en">On a factory floor, a request passes through several people before anyone picks up a tool. When that happens on paper, nobody can say where it stopped.</span><span data-lang="fa">در کارخانه، هر درخواست پیش از شروع کار از دست چند نفر رد می‌شود. وقتی این مسیر کاغذی باشد، کسی نمی‌داند کار کجا مانده است.</span></p>
+      </div>
+    </div>
+    <div class="story reveal">
+      <h2><span data-lang="en">The approach</span><span data-lang="fa">راه‌حل</span></h2>
+      <div class="story-body">
+        <p><span data-lang="en">The organisation chart drives everything. It decides who approves a request, who can be given the work and what each person may see.</span><span data-lang="fa">همه‌چیز از نمودار سازمانی می‌آید: چه کسی درخواست را تأیید می‌کند، کار به چه کسی می‌رسد و هر کس چه چیزی را می‌بیند.</span></p>
+        <p><span data-lang="en">Nothing about one factory is written into the code. Posts, request types, forms, shifts and letterheads are set by the admin and can be moved to another site.</span><span data-lang="fa">هیچ چیز مخصوص یک کارخانه در کد نیست. پست‌ها، نوع درخواست، فرم، شیفت و سربرگ را مدیر تنظیم می‌کند و می‌شود به کارخانه‌ی دیگری منتقل کرد.</span></p>
+      </div>
+    </div>
+    <div class="story reveal">
+      <h2><span data-lang="en">What it does</span><span data-lang="fa">چه می‌کند</span></h2>
+      <div class="story-body">
+        <ul class="outcomes">
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span><span data-lang="en">Requests go to the right supervisor, then to the person who does the work.</span><span data-lang="fa">درخواست به سرپرست درست می‌رسد و بعد به کسی که کار را انجام می‌دهد.</span></span></li>
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span><span data-lang="en">Late work is followed up automatically.</span><span data-lang="fa">کارهای عقب‌افتاده خودکار پیگیری می‌شوند.</span></span></li>
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span><span data-lang="en">Shift handover, team chat and announcements replace the paper notebook.</span><span data-lang="fa">تحویل شیفت، گفتگوی تیمی و اعلان عمومی جای دفتر کاغذی را می‌گیرد.</span></span></li>
+          <li><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span><span data-lang="en">Forms and letters are signed in the app and printed with a QR code that can be verified.</span><span data-lang="fa">فرم و نامه داخل برنامه امضا و با QR قابل‌تأیید چاپ می‌شود.</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h2"><span data-lang="en">The hard parts</span><span data-lang="fa">بخش‌های سخت کار</span></h2>
+    <div class="bento">
+      <article class="cell wide dots reveal">
+        <h3><span data-lang="en">Access rules live in the database</span><span data-lang="fa">قاعده‌ی دسترسی در خود پایگاه داده</span></h3>
+        <p><span data-lang="en">Each person sees only what their post allows. PostgreSQL enforces this row by row, so a mistake in one page cannot open someone else's records.</span><span data-lang="fa">هر کس فقط چیزی را می‌بیند که پستش اجازه می‌دهد. این قاعده سطربه‌سطر در PostgreSQL اجرا می‌شود تا اشتباه در یک صفحه، اطلاعات دیگران را باز نکند.</span></p>
+      </article>
+      <article class="cell  reveal">
+        <h3><span data-lang="en">Works with weak internet</span><span data-lang="fa">کار با اینترنت ضعیف</span></h3>
+        <p><span data-lang="en">Requests made offline are kept on the phone and sent when the connection returns, without duplicates.</span><span data-lang="fa">درخواست آفلاین روی گوشی می‌ماند و با وصل شدن اینترنت، بدون تکرار ارسال می‌شود.</span></p>
+      </article>
+      <article class="cell tint reveal">
+        <h3><span data-lang="en">Not everyone has a phone</span><span data-lang="fa">همه گوشی ندارند</span></h3>
+        <p><span data-lang="en">A shared tablet in each unit lets workers without a phone file requests, and QR labels identify machines.</span><span data-lang="fa">تبلت مشترک هر واحد به کارگر بدون گوشی امکان ثبت درخواست می‌دهد و برچسب QR دستگاه را مشخص می‌کند.</span></p>
+      </article>
+      <article class="cell wide reveal">
+        <h3><span data-lang="en">A record nobody can edit</span><span data-lang="fa">سابقه‌ای که کسی تغییرش نمی‌دهد</span></h3>
+        <p><span data-lang="en">Every action goes into an audit log that cannot be changed and is checked each night. Backups are encrypted, and the system can restore one to test it.</span><span data-lang="fa">هر اقدام در دفتری ثبت می‌شود که قابل تغییر نیست و هر شب بررسی می‌شود. پشتیبان‌ها رمزنگاری می‌شوند و سامانه می‌تواند برای آزمایش، یکی را بازیابی کند.</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section style="padding-bottom:clamp(56px,8vw,96px)">
+  <div class="wrap">
+    <a class="next" href="judicial-efiling.html">
+      <div><small><span data-lang="en">Next project</span><span data-lang="fa">پروژه‌ی بعدی</span></small><strong><span data-lang="en">Judicial e-filing, without an operator</span><span data-lang="fa">ثبت الکترونیک پرونده، بدون اپراتور</span></strong></div>
+      <span class="go"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></span>
+    </a>
+  </div>
+</section>
+
+<section class="sec" id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <p class="eyebrow"><span data-lang="en">Contact</span><span data-lang="fa">تماس</span></p>
+        <h2><span data-lang="en">Have a process that still runs on copy and paste?</span><span data-lang="fa">فرایندی دارید که هنوز با کپی و پیست انجام می‌شود؟</span></h2>
+        <p class="lead"><span data-lang="en">I'm open to projects and full-time remote roles, with clients in Iran and abroad. Describe the process in a few lines, and I will tell you whether it can be automated and how.</span><span data-lang="fa">برای پروژه و همکاری تمام‌وقت دورکاری، با مشتریان داخل و خارج از ایران آماده‌ام. فرایندتان را در چند خط بنویسید تا بگویم آیا می‌شود خودکارش کرد و چطور.</span></p>
+      </div>
+      <div class="reach">
+        <span class="mail"><a href="mailto:hadimhm79@gmail.com" id="email">hadimhm79@gmail.com</a><button type="button" data-copy="email"><span data-copy-label>{{Copy|کپی}}</span></button></span>
+        <a class="out" href="tel:+989135229895"><span data-lang="en"><bdi dir="ltr">+98 913 522 9895</bdi></span><span data-lang="fa"><bdi dir="ltr">۰۹۱۳ ۵۲۲ ۹۸۹۵</bdi></span></a>
+        <a class="out" href="https://www.linkedin.com/in/hadi-montazeran-4b4931239" target="_blank" rel="noopener"><span data-lang="en">LinkedIn</span><span data-lang="fa">لینکدین</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span><span data-lang="en">© 2026 Hadi Montazeran</span><span data-lang="fa">© ۲۰۲۶ هادی منتظران</span></span>
+    <span><span data-lang="en">Project details are generalised. No client data is shown.</span><span data-lang="fa">جزئیات پروژه‌ها به‌صورت کلی آمده و هیچ اطلاعاتی از مشتریان نمایش داده نشده است.</span></span>
+  </div>
+</footer>
+<script src="@assets/site.js"></script>
+</body>
+</html>
