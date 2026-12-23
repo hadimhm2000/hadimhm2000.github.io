@@ -611,3 +611,13 @@ html[dir="rtl"] .pcard .cover.pic .desk{object-position:top left}
 .status{white-space:nowrap;padding-top:7px}
 @media (max-width:1240px){.ptop{flex-wrap:wrap}.ptop b{flex:1 1 60%}.status{margin-inline-start:0;flex-basis:100%;padding-top:0}}
 @media (max-width:900px){.pindex a{font-size:13.5px}}
+
+/* card actions: the case-study link covers the card, the bot link sits above it */
+.pcard{position:relative}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.pcard .go,.pcard .bot{text-decoration:none;white-space:nowrap}
+.pcard .go::after{content:"";position:absolute;inset:0;border-radius:inherit;z-index:1}
+.pcard .go::after{border-radius:30px}
+.pcard .bot{position:relative;z-index:2;display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:9px 18px;border-radius:999px;border:1.5px solid color-mix(in srgb,var(--accent) 45%,transparent);color:var(--accent);font-weight:500;transition:background-color .2s,border-color .2s}
+.pcard .bot:hover{background:color-mix(in srgb,var(--accent) 12%,transparent);border-color:var(--accent)}
+.btn-proj{background:var(--block);color:var(--block-ink);min-height:48px}
