@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Python automation for portals without an API · Hadi Montazeran</title>
 <meta name="description" content="Hadi Montazeran builds bots and browser automation for office and legal processes on portals that have no API. See two systems in daily use.">
+<link rel="preload" href="assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://hadimhm2000.github.io/">
 <link rel="alternate" hreflang="en" href="https://hadimhm2000.github.io/">
 <link rel="alternate" hreflang="fa" href="https://hadimhm2000.github.io/fa/">
@@ -56,10 +57,10 @@
         <div class="ba rise d4">
       <p class="ba-title">Court filing, before and after</p>
       <ul>
-        <li><span class="was">Dozens of forms and popups, filled in by hand</span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>The bot fills in the portal and returns the tracking code</span></span></li>
-        <li><span class="was">A typo in an ID shows up at the last step</span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>IDs are checked as they are typed</span></span></li>
-        <li><span class="was">One case at a time</span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Bulk filing from one spreadsheet</span></span></li>
-        <li><span class="was">The client visits an office</span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>The client files from a phone</span></span></li>
+        <li><span class="was"><s>Dozens of forms and popups, filled in by hand</s></span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>The bot fills in the portal and returns the tracking code</span></span></li>
+        <li><span class="was"><s>A typo in an ID shows up at the last step</s></span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>IDs are checked as they are typed</span></span></li>
+        <li><span class="was"><s>One case at a time</s></span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>Bulk filing from one spreadsheet</span></span></li>
+        <li><span class="was"><s>The client visits an office</s></span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>The client files from a phone</span></span></li>
       </ul>
     </div>
       </div>
@@ -72,8 +73,15 @@
       <p class="lead">Two bots in daily use, a court-notice assistant and a factory app ready for its pilot. Each one is built to replace work done by hand.</p>
     </div>
 
+    <nav class="pindex" aria-label="Jump to a project">
+      <a class="p-judicial" href="#judicial"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14.5l2.2 2.2L15.5 12"/></svg></i><span>E-filing</span></a>
+      <a class="p-regional" href="#regional"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg></i><span>Property value</span></a>
+      <a class="p-notices" href="#notices"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.500V11a6 6 0 0 1 12 0v5.500l1.5 2h-15z"/><path d="M10 21h4"/></svg></i><span>Court notices</span></a>
+      <a class="p-factory" href="#factory"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4v-4l6 4V4h5v17z"/><path d="M8 17.500h.01M12 17.500h.01M16 17.500h.01"/></svg></i><span>Factory app</span></a>
+    </nav>
+
     <div class="projects">
-      <a class="pcard reveal" href="projects/judicial-efiling.html">
+      <a class="pcard p-judicial reveal" id="judicial" href="projects/judicial-efiling.html">
         <div class="cover flow" aria-hidden="true">
           <ol>
             <li><b>01</b><span>Client message</span><i></i></li>
@@ -85,6 +93,7 @@
           </ol>
         </div>
         <div class="pbody">
+          <div class="ptop"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14.5l2.2 2.2L15.5 12"/></svg></i><b>E-filing</b><span class="status">In daily use</span></div>
           <div>
             <p class="meta">2026, Python and Playwright</p>
             <h3>Judicial e-filing, without an operator</h3>
@@ -99,9 +108,10 @@
         </div>
       </a>
 
-      <a class="pcard flip-card reveal" href="projects/regional-value.html">
+      <a class="pcard p-regional flip-card reveal" id="regional" href="projects/regional-value.html">
         <div class="cover map"><canvas data-rings aria-label="Animation: searching rings around a map pin for the nearest block with a published value" role="img"></canvas></div>
         <div class="pbody">
+          <div class="ptop"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg></i><b>Property value</b><span class="status">In use at judicial offices</span></div>
           <div>
             <p class="meta">2026, Python and PDF reporting</p>
             <h3>Regional property value, from a pin on the map</h3>
@@ -116,18 +126,19 @@
         </div>
       </a>
 
-      <a class="pcard reveal" href="projects/legal-automation.html">
-        <div class="cover flow" aria-hidden="true">
-          <ol>
-            <li><b>01</b><span>Client signs in, inside the chat</span><i></i></li>
-            <li><b>02</b><span>New notices found</span><i></i></li>
-            <li><b>03</b><span>PDF and attachments sent</span><i></i></li>
-            <li><b>04</b><span>Hearing date read</span><i></i></li>
-            <li><b>05</b><span>Reminder two days before</span><i></i></li>
-            <li class="final"><b>06</b><span>Reminder one day before</span><i><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg></i></li>
-          </ol>
+      <a class="pcard p-notices reveal" id="notices" href="projects/legal-automation.html">
+        <div class="cover notice" aria-hidden="true">
+          <div class="paper">
+            <p class="ptitle">Court notice<em>PDF</em></p>
+            <i class="ln"></i><i class="ln s"></i>
+            <p class="when">Hearing: Wednesday 6 January, 10:00</p>
+            <i class="ln"></i><i class="ln xs"></i>
+          </div>
+          <ol class="week"><li class=""><small>Sun</small><b>3</b></li><li class="bell"><small>Mon</small><b>4</b><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.500V11a6 6 0 0 1 12 0v5.500l1.5 2h-15z"/><path d="M10 21h4"/></svg></i></li><li class="bell"><small>Tue</small><b>5</b><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.500V11a6 6 0 0 1 12 0v5.500l1.5 2h-15z"/><path d="M10 21h4"/></svg></i></li><li class="day"><small>Wed</small><b>6</b></li><li class=""><small>Thu</small><b>7</b></li></ol>
+          <p class="cap">The date becomes two reminders</p>
         </div>
         <div class="pbody">
+          <div class="ptop"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.500V11a6 6 0 0 1 12 0v5.500l1.5 2h-15z"/><path d="M10 21h4"/></svg></i><b>Court notices</b><span class="status">Available in the main bot</span></div>
           <div>
             <p class="meta">2026, Python and Playwright</p>
             <h3>Court notices and case tracking, without checking the portal</h3>
@@ -142,11 +153,15 @@
         </div>
       </a>
 
-      <a class="pcard flip-card reveal" href="projects/factory-cwm.html">
-        <div class="cover pic"><img src="assets/shots/factory-dashboard.webp" alt="CWM supervisor dashboard with sample data" loading="lazy" width="1600" height="1000"></div>
+      <a class="pcard p-factory flip-card reveal" id="factory" href="projects/factory-cwm.html">
+        <div class="cover pic">
+          <img class="desk" src="assets/shots/factory-dashboard.webp" alt="CWM supervisor dashboard with sample data" loading="lazy" width="1600" height="1000">
+          <img class="phone" src="assets/shots/factory-home.webp" alt="CWM home screen on a phone" loading="lazy" width="600" height="1298">
+        </div>
         <div class="pbody">
+          <div class="ptop"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4v-4l6 4V4h5v17z"/><path d="M8 17.500h.01M12 17.500h.01M16 17.500h.01"/></svg></i><b>Factory app</b><span class="status">Ready for a pilot</span></div>
           <div>
-            <p class="meta">2026, Django and PostgreSQL, ready for a pilot</p>
+            <p class="meta">2026, Django and PostgreSQL</p>
             <h3>Factory requests and handovers, without paper</h3>
             <p class="sum">An installable web app for requests, approvals, shift handover, messages, forms and letters, from operator to CEO.</p>
           </div>
@@ -171,21 +186,25 @@
   <div class="wrap">
     <h2 class="h2">What I can build for you</h2>
     <div class="svc">
-      <div class="reveal">
+      <div>
         <h3>Browser and portal automation</h3>
         <p>Forms, uploads and multi-step flows on websites that have no API.</p>
+        <div class="seen"><a class="p-judicial" href="#judicial"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14.5l2.2 2.2L15.5 12"/></svg></i>E-filing</a><a class="p-notices" href="#notices"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.500V11a6 6 0 0 1 12 0v5.500l1.5 2h-15z"/><path d="M10 21h4"/></svg></i>Court notices</a></div>
       </div>
-      <div class="reveal">
+      <div>
         <h3>Chat bots with data checks</h3>
         <p>Bots that collect data, validate it, take payment in chat and pass it to your system.</p>
+        <div class="seen"><a class="p-judicial" href="#judicial"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14.5l2.2 2.2L15.5 12"/></svg></i>E-filing</a><a class="p-regional" href="#regional"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg></i>Property value</a></div>
       </div>
-      <div class="reveal">
+      <div>
         <h3>Document processing and reports</h3>
         <p>Read PDF, Word and Excel files, extract the data, and generate PDF reports, including right-to-left layouts.</p>
+        <div class="seen"><a class="p-regional" href="#regional"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg></i>Property value</a><a class="p-notices" href="#notices"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.500V11a6 6 0 0 1 12 0v5.500l1.5 2h-15z"/><path d="M10 21h4"/></svg></i>Court notices</a></div>
       </div>
-      <div class="reveal">
+      <div>
         <h3>Built to keep running</h3>
         <p>Automated tests, retries, recovery after crashes and monitoring on your server.</p>
+        <div class="seen"><a class="p-regional" href="#regional"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg></i>Property value</a><a class="p-factory" href="#factory"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4v-4l6 4V4h5v17z"/><path d="M8 17.500h.01M12 17.500h.01M16 17.500h.01"/></svg></i>Factory app</a></div>
       </div>
     </div>
   </div>
@@ -195,10 +214,10 @@
   <div class="wrap">
     <h2 class="h2">How we work together</h2>
     <ol class="steps">
-      <li class="reveal"><h3>You describe the process</h3><p>A few lines or a screen recording is enough to start.</p></li>
-      <li class="reveal"><h3>I map the real steps</h3><p>Including the exceptions and the points where it breaks.</p></li>
-      <li class="reveal"><h3>We agree on scope</h3><p>Scope, price and schedule are written down before work starts.</p></li>
-      <li class="reveal"><h3>I build, test and hand over</h3><p>You see it working in stages, and it is installed where you need it.</p></li>
+      <li><h3>You describe the process</h3><p>A few lines or a screen recording is enough to start.</p></li>
+      <li><h3>I map the real steps</h3><p>Including the exceptions and the points where it breaks.</p></li>
+      <li><h3>We agree on scope</h3><p>Scope, price and schedule are written down before work starts.</p></li>
+      <li><h3>I build, test and hand over</h3><p>You see it working in stages, and it is installed where you need it.</p></li>
     </ol>
   </div>
 </section>

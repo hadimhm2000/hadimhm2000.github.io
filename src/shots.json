@@ -4,19 +4,25 @@
     {
       "file": "bot-menu.webp",
       "en": "The bot's service menu in the messaging app: inquiries, petitions, legal notices, appeals and legal calculators",
-      "fa": "منوی خدمات ربات در پیام‌رسان بله: استعلام، دادخواست، اظهارنامه، لایحه، دعاوی اعتراضی و محاسبات حقوقی"
+      "fa": "منوی خدمات ربات در پیام‌رسان بله: استعلام، دادخواست، اظهارنامه، لایحه، دعاوی اعتراضی و محاسبات حقوقی",
+      "w": 591,
+      "h": 1171
     }
   ],
   "regional-value": [
     {
       "file": "report-1.webp",
       "en": "First page of the PDF report: property details, ownership share and total value. Address and tracking code removed.",
-      "fa": "صفحه‌ی اول گزارش PDF: مشخصات ملک، سهم مالکانه و ارزش کل. آدرس و کد رهگیری حذف شده است."
+      "fa": "صفحه‌ی اول گزارش PDF: مشخصات ملک، سهم مالکانه و ارزش کل. آدرس و کد رهگیری حذف شده است.",
+      "w": 1000,
+      "h": 1413
     },
     {
       "file": "report-2.webp",
       "en": "Second page: every step of the calculation and the rules applied",
-      "fa": "صفحه‌ی دوم: محاسبه‌ی گام‌به‌گام و ضوابط اعمال‌شده"
+      "fa": "صفحه‌ی دوم: محاسبه‌ی گام‌به‌گام و ضوابط اعمال‌شده",
+      "w": 1000,
+      "h": 1413
     }
   ],
   "factory-cwm": [
@@ -24,29 +30,39 @@
       "file": "factory-dashboard.webp",
       "wide": true,
       "en": "The supervisor's dashboard: approvals, overdue work and updates. All names and records are sample data.",
-      "fa": "داشبورد سرپرست: تأییدها، کارهای عقب‌افتاده و تازه‌ها. همه‌ی نام‌ها و موارد، داده‌ی نمونه است."
+      "fa": "داشبورد سرپرست: تأییدها، کارهای عقب‌افتاده و تازه‌ها. همه‌ی نام‌ها و موارد، داده‌ی نمونه است.",
+      "w": 1600,
+      "h": 1000
     },
     {
       "file": "factory-home.webp",
       "en": "The operator's home screen",
-      "fa": "صفحه‌ی اصلی اپراتور"
+      "fa": "صفحه‌ی اصلی اپراتور",
+      "w": 600,
+      "h": 1298
     },
     {
       "file": "factory-tasks.webp",
       "en": "Tasks assigned to a mechanic",
-      "fa": "کارهای واگذارشده به مکانیک"
+      "fa": "کارهای واگذارشده به مکانیک",
+      "w": 600,
+      "h": 1298
     },
     {
       "file": "factory-chat.webp",
       "en": "Team chat between production and maintenance",
-      "fa": "گفتگوی تولید و نگهداری"
+      "fa": "گفتگوی تولید و نگهداری",
+      "w": 600,
+      "h": 1298
     }
   ],
   "legal-automation": [
     {
       "file": "notices-bot.webp",
       "en": "The bot prompts the client at 8:00 and 18:00, and one tap starts the check. The menu below opens notices, cases, appointments and reminders.",
-      "fa": "ربات ساعت ۸ و ۱۸ خبر می‌دهد و بررسی با یک دکمه شروع می‌شود. منوی پایین: ابلاغیه‌ها، پرونده، نوبت قضایی و یادآوری‌ها."
+      "fa": "ربات ساعت ۸ و ۱۸ خبر می‌دهد و بررسی با یک دکمه شروع می‌شود. منوی پایین: ابلاغیه‌ها، پرونده، نوبت قضایی و یادآوری‌ها.",
+      "w": 591,
+      "h": 1115
     }
   ]
 }

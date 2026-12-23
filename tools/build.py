@@ -36,7 +36,9 @@ def seo(page, lang, html):
     title = re.search(r"<title>(.*?)</title>", html)[1]
     desc = re.search(r'name="description" content="(.*?)"', html)[1]
     img = f"{SITE}assets/og-{lang}.png"
-    out = [f'<link rel="canonical" href="{url(page, lang)}">',
+    font = "vazirmatn-arabic" if lang == "fa" else "geist-latin"
+    out = [f'<link rel="preload" href="@assets/fonts/{font}-wght-normal.woff2" as="font" type="font/woff2" crossorigin>',
+           f'<link rel="canonical" href="{url(page, lang)}">',
            f'<link rel="alternate" hreflang="en" href="{url(page, "en")}">',
            f'<link rel="alternate" hreflang="fa" href="{url(page, "fa")}">',
            f'<link rel="alternate" hreflang="x-default" href="{url(page, "en")}">',
@@ -58,11 +60,15 @@ def seo(page, lang, html):
     return "\n".join(out)
 
 
+def size(i):
+    return f' width="{i["w"]}" height="{i["h"]}"' if "w" in i else ""
+
+
 def gallery(page, lang):
     items = SHOTS.get(Path(page).stem) or []
     if not items:
         return ""
-    figs = "".join(f'\n      <figure{" class=wide" if i.get("wide") else ""}><img src="@assets/shots/{escape(i["file"])}" alt="{escape(i[lang])}" loading="lazy">'
+    figs = "".join(f'\n      <figure{" class=wide" if i.get("wide") else ""}><img src="@assets/shots/{escape(i["file"])}" alt="{escape(i[lang])}" loading="lazy"{size(i)}>'
                    f"<figcaption>{escape(i[lang])}</figcaption></figure>" for i in items)
     head = "See it working" if lang == "en" else "نمونه‌ی واقعی کار"
     return (f'<section class="sec" id="screens" style="padding-bottom:0">\n  <div class="wrap">\n    <h2 class="h2">{head}</h2>'

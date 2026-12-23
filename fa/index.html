@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>اتوماسیون فرایندهای اداری و حقوقی با Python · هادی منتظران</title>
 <meta name="description" content="هادی منتظران؛ ساخت ربات و اتوماسیون مرورگر برای فرایندهای اداری و حقوقی روی سامانه‌هایی که API ندارند. دو سامانه‌ی در حال استفاده را ببینید.">
+<link rel="preload" href="../assets/fonts/vazirmatn-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://hadimhm2000.github.io/fa/">
 <link rel="alternate" hreflang="en" href="https://hadimhm2000.github.io/">
 <link rel="alternate" hreflang="fa" href="https://hadimhm2000.github.io/fa/">
@@ -56,10 +57,10 @@
         <div class="ba rise d4">
       <p class="ba-title">ثبت پرونده‌ی قضایی، قبل و بعد</p>
       <ul>
-        <li><span class="was">ده‌ها فرم و پاپ‌آپ که دستی پر می‌شود</span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>ربات درگاه را پر می‌کند و کد رهگیری را برمی‌گرداند</span></span></li>
-        <li><span class="was">اشتباه در کد ملی در مرحله‌ی آخر معلوم می‌شود</span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>کد ملی همان لحظه‌ی تایپ بررسی می‌شود</span></span></li>
-        <li><span class="was">پرونده‌به‌پرونده</span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>ثبت گروهی از یک فایل اکسل</span></span></li>
-        <li><span class="was">مراجعه‌ی حضوری مشتری</span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>ثبت پرونده با گوشی</span></span></li>
+        <li><span class="was"><s>ده‌ها فرم و پاپ‌آپ که دستی پر می‌شود</s></span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>ربات درگاه را پر می‌کند و کد رهگیری را برمی‌گرداند</span></span></li>
+        <li><span class="was"><s>اشتباه در کد ملی در مرحله‌ی آخر معلوم می‌شود</s></span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>کد ملی همان لحظه‌ی تایپ بررسی می‌شود</span></span></li>
+        <li><span class="was"><s>پرونده‌به‌پرونده</s></span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>ثبت گروهی از یک فایل اکسل</span></span></li>
+        <li><span class="was"><s>مراجعه‌ی حضوری مشتری</s></span><span class="now"><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg><span>ثبت پرونده با گوشی</span></span></li>
       </ul>
     </div>
       </div>
@@ -72,8 +73,15 @@
       <p class="lead">دو ربات در استفاده‌ی روزانه، یک دستیار ابلاغیه و یک سامانه‌ی کارخانه که آماده‌ی اجرای آزمایشی است. هر کدام برای جایگزینی یک کار دستی ساخته شده است.</p>
     </div>
 
+    <nav class="pindex" aria-label="پرش به پروژه">
+      <a class="p-judicial" href="#judicial"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14.5l2.2 2.2L15.5 12"/></svg></i><span>ثبت پرونده</span></a>
+      <a class="p-regional" href="#regional"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg></i><span>ارزش منطقه‌ای</span></a>
+      <a class="p-notices" href="#notices"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.500V11a6 6 0 0 1 12 0v5.500l1.5 2h-15z"/><path d="M10 21h4"/></svg></i><span>ابلاغیه و پرونده</span></a>
+      <a class="p-factory" href="#factory"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4v-4l6 4V4h5v17z"/><path d="M8 17.500h.01M12 17.500h.01M16 17.500h.01"/></svg></i><span>سامانه‌ی کارخانه</span></a>
+    </nav>
+
     <div class="projects">
-      <a class="pcard reveal" href="projects/judicial-efiling.html">
+      <a class="pcard p-judicial reveal" id="judicial" href="projects/judicial-efiling.html">
         <div class="cover flow" aria-hidden="true">
           <ol>
             <li><b>01</b><span>پیام مشتری</span><i></i></li>
@@ -85,6 +93,7 @@
           </ol>
         </div>
         <div class="pbody">
+          <div class="ptop"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14.5l2.2 2.2L15.5 12"/></svg></i><b>ثبت پرونده</b><span class="status">در حال استفاده‌ی روزانه</span></div>
           <div>
             <p class="meta">۲۰۲۶، Python و Playwright</p>
             <h3>ثبت الکترونیک پرونده، بدون اپراتور</h3>
@@ -99,9 +108,10 @@
         </div>
       </a>
 
-      <a class="pcard flip-card reveal" href="projects/regional-value.html">
+      <a class="pcard p-regional flip-card reveal" id="regional" href="projects/regional-value.html">
         <div class="cover map"><canvas data-rings aria-label="انیمیشن: جستجوی حلقه‌ای برای نزدیک‌ترین بلوک دارای ارزش" role="img"></canvas></div>
         <div class="pbody">
+          <div class="ptop"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg></i><b>ارزش منطقه‌ای</b><span class="status">در حال استفاده در دفاتر قضایی</span></div>
           <div>
             <p class="meta">۲۰۲۶، Python و گزارش PDF</p>
             <h3>ارزش منطقه‌ای ملک، با یک نقطه روی نقشه</h3>
@@ -116,18 +126,19 @@
         </div>
       </a>
 
-      <a class="pcard reveal" href="projects/legal-automation.html">
-        <div class="cover flow" aria-hidden="true">
-          <ol>
-            <li><b>01</b><span>ورود کاربر، داخل گفتگو</span><i></i></li>
-            <li><b>02</b><span>یافتن ابلاغیه‌های جدید</span><i></i></li>
-            <li><b>03</b><span>ارسال PDF و پیوست‌ها</span><i></i></li>
-            <li><b>04</b><span>خواندن تاریخ جلسه</span><i></i></li>
-            <li><b>05</b><span>یادآوری دو روز قبل</span><i></i></li>
-            <li class="final"><b>06</b><span>یادآوری یک روز قبل</span><i><svg class="ico" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M229.66,77.66l-128,128a8,8,0,0,1-11.32,0l-56-56a8,8,0,0,1,11.32-11.32L96,188.69,218.34,66.34a8,8,0,0,1,11.32,11.32Z"/></svg></i></li>
-          </ol>
+      <a class="pcard p-notices reveal" id="notices" href="projects/legal-automation.html">
+        <div class="cover notice" aria-hidden="true">
+          <div class="paper">
+            <p class="ptitle">ابلاغیه<em>PDF</em></p>
+            <i class="ln"></i><i class="ln s"></i>
+            <p class="when">جلسه: چهارشنبه ۱۶ دی، ساعت ۱۰</p>
+            <i class="ln"></i><i class="ln xs"></i>
+          </div>
+          <ol class="week"><li class=""><small>یک</small><b>۱۳</b></li><li class="bell"><small>دو</small><b>۱۴</b><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.500V11a6 6 0 0 1 12 0v5.500l1.5 2h-15z"/><path d="M10 21h4"/></svg></i></li><li class="bell"><small>سه</small><b>۱۵</b><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.500V11a6 6 0 0 1 12 0v5.500l1.5 2h-15z"/><path d="M10 21h4"/></svg></i></li><li class="day"><small>چهار</small><b>۱۶</b></li><li class=""><small>پنج</small><b>۱۷</b></li></ol>
+          <p class="cap">تاریخ جلسه به دو یادآوری تبدیل می‌شود</p>
         </div>
         <div class="pbody">
+          <div class="ptop"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.500V11a6 6 0 0 1 12 0v5.500l1.5 2h-15z"/><path d="M10 21h4"/></svg></i><b>ابلاغیه و پرونده</b><span class="status">در دسترس از ربات اصلی</span></div>
           <div>
             <p class="meta">۲۰۲۶، Python و Playwright</p>
             <h3>پیگیری ابلاغیه و پرونده، بدون سر زدن به سامانه</h3>
@@ -142,11 +153,15 @@
         </div>
       </a>
 
-      <a class="pcard flip-card reveal" href="projects/factory-cwm.html">
-        <div class="cover pic"><img src="../assets/shots/factory-dashboard.webp" alt="داشبورد سرپرست در CWM با داده‌ی نمونه" loading="lazy" width="1600" height="1000"></div>
+      <a class="pcard p-factory flip-card reveal" id="factory" href="projects/factory-cwm.html">
+        <div class="cover pic">
+          <img class="desk" src="../assets/shots/factory-dashboard.webp" alt="داشبورد سرپرست در CWM با داده‌ی نمونه" loading="lazy" width="1600" height="1000">
+          <img class="phone" src="../assets/shots/factory-home.webp" alt="صفحه‌ی اصلی CWM در گوشی" loading="lazy" width="600" height="1298">
+        </div>
         <div class="pbody">
+          <div class="ptop"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4v-4l6 4V4h5v17z"/><path d="M8 17.500h.01M12 17.500h.01M16 17.500h.01"/></svg></i><b>سامانه‌ی کارخانه</b><span class="status">آماده‌ی اجرای آزمایشی</span></div>
           <div>
-            <p class="meta">۲۰۲۶، Django و PostgreSQL، آماده‌ی اجرای آزمایشی</p>
+            <p class="meta">۲۰۲۶، Django و PostgreSQL</p>
             <h3>درخواست و تحویل کار در کارخانه، بدون کاغذ</h3>
             <p class="sum">برنامه‌ی وب قابل نصب برای درخواست، تأیید، تحویل شیفت، پیام، فرم و نامه؛ از اپراتور تا مدیرعامل.</p>
           </div>
@@ -171,21 +186,25 @@
   <div class="wrap">
     <h2 class="h2">چه کاری برایتان انجام می‌دهم</h2>
     <div class="svc">
-      <div class="reveal">
+      <div>
         <h3>اتوماسیون مرورگر و پرتال</h3>
         <p>فرم، بارگذاری و فرایندهای چندمرحله‌ای روی سایت‌هایی که API ندارند.</p>
+        <div class="seen"><a class="p-judicial" href="#judicial"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14.5l2.2 2.2L15.5 12"/></svg></i>ثبت پرونده</a><a class="p-notices" href="#notices"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.500V11a6 6 0 0 1 12 0v5.500l1.5 2h-15z"/><path d="M10 21h4"/></svg></i>ابلاغیه و پرونده</a></div>
       </div>
-      <div class="reveal">
+      <div>
         <h3>ربات گفتگو با اعتبارسنجی داده</h3>
         <p>رباتی که داده را جمع می‌کند، بررسی می‌کند، پرداخت را داخل چت می‌گیرد و به سامانه‌ی شما می‌سپارد.</p>
+        <div class="seen"><a class="p-judicial" href="#judicial"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14.5l2.2 2.2L15.5 12"/></svg></i>ثبت پرونده</a><a class="p-regional" href="#regional"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg></i>ارزش منطقه‌ای</a></div>
       </div>
-      <div class="reveal">
+      <div>
         <h3>پردازش اسناد و گزارش</h3>
         <p>خواندن فایل‌های PDF، Word و Excel، استخراج داده و تولید گزارش PDF، شامل چیدمان راست‌به‌چپ.</p>
+        <div class="seen"><a class="p-regional" href="#regional"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg></i>ارزش منطقه‌ای</a><a class="p-notices" href="#notices"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16.500V11a6 6 0 0 1 12 0v5.500l1.5 2h-15z"/><path d="M10 21h4"/></svg></i>ابلاغیه و پرونده</a></div>
       </div>
-      <div class="reveal">
+      <div>
         <h3>ساخته‌شده برای کار مداوم</h3>
         <p>تست خودکار، تلاش مجدد، بازیابی پس از قطعی و پایش روی سرور شما.</p>
+        <div class="seen"><a class="p-regional" href="#regional"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg></i>ارزش منطقه‌ای</a><a class="p-factory" href="#factory"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V10l6 4v-4l6 4V4h5v17z"/><path d="M8 17.500h.01M12 17.500h.01M16 17.500h.01"/></svg></i>سامانه‌ی کارخانه</a></div>
       </div>
     </div>
   </div>
@@ -195,10 +214,10 @@
   <div class="wrap">
     <h2 class="h2">روند همکاری</h2>
     <ol class="steps">
-      <li class="reveal"><h3>فرایند را توضیح می‌دهید</h3><p>چند خط توضیح یا ضبط صفحه برای شروع کافی است.</p></li>
-      <li class="reveal"><h3>مراحل واقعی را بررسی می‌کنم</h3><p>همراه با استثناها و جاهایی که کار گیر می‌کند.</p></li>
-      <li class="reveal"><h3>روی محدوده توافق می‌کنیم</h3><p>محدوده، هزینه و زمان‌بندی پیش از شروع کار مکتوب می‌شود.</p></li>
-      <li class="reveal"><h3>می‌سازم، تست می‌کنم و تحویل می‌دهم</h3><p>مرحله‌به‌مرحله کار کردنش را می‌بینید و در محل موردنیازتان نصب می‌شود.</p></li>
+      <li><h3>فرایند را توضیح می‌دهید</h3><p>چند خط توضیح یا ضبط صفحه برای شروع کافی است.</p></li>
+      <li><h3>مراحل واقعی را بررسی می‌کنم</h3><p>همراه با استثناها و جاهایی که کار گیر می‌کند.</p></li>
+      <li><h3>روی محدوده توافق می‌کنیم</h3><p>محدوده، هزینه و زمان‌بندی پیش از شروع کار مکتوب می‌شود.</p></li>
+      <li><h3>می‌سازم، تست می‌کنم و تحویل می‌دهم</h3><p>مرحله‌به‌مرحله کار کردنش را می‌بینید و در محل موردنیازتان نصب می‌شود.</p></li>
     </ol>
   </div>
 </section>

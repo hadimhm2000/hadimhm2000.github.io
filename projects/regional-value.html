@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Regional property value bot, case study · Hadi Montazeran</title>
 <meta name="description" content="Case study: official property values from a pin on the map, with land, building and ownership-share calculations and a PDF report.">
+<link rel="preload" href="../assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://hadimhm2000.github.io/projects/regional-value.html">
 <link rel="alternate" hreflang="en" href="https://hadimhm2000.github.io/projects/regional-value.html">
 <link rel="alternate" hreflang="fa" href="https://hadimhm2000.github.io/fa/projects/regional-value.html">
@@ -22,7 +23,7 @@
 <link rel="stylesheet" href="../assets/site.css">
 
 </head>
-<body>
+<body class="p-regional">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="wrap">
@@ -43,6 +44,7 @@
     <div class="phero-grid">
       <div>
         <p class="inuse rise">In use at judicial e-services offices</p>
+        <p class="pname rise"><i class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.400"/></svg></i>Property value</p>
         <h1 class="rise">Regional property value, from a pin on the map</h1>
         <p class="lead rise d1">A bot in use at judicial e-services offices. Staff drop a pin or type an address, and the bot returns the official tax value of the property, worked out for land, building and the owner's share, as a PDF report.</p>
       </div>
@@ -77,8 +79,8 @@
   <div class="wrap">
     <h2 class="h2">See it working</h2>
     <div class="shots">
-      <figure><img src="../assets/shots/report-1.webp" alt="First page of the PDF report: property details, ownership share and total value. Address and tracking code removed." loading="lazy"><figcaption>First page of the PDF report: property details, ownership share and total value. Address and tracking code removed.</figcaption></figure>
-      <figure><img src="../assets/shots/report-2.webp" alt="Second page: every step of the calculation and the rules applied" loading="lazy"><figcaption>Second page: every step of the calculation and the rules applied</figcaption></figure>
+      <figure><img src="../assets/shots/report-1.webp" alt="First page of the PDF report: property details, ownership share and total value. Address and tracking code removed." loading="lazy" width="1000" height="1413"><figcaption>First page of the PDF report: property details, ownership share and total value. Address and tracking code removed.</figcaption></figure>
+      <figure><img src="../assets/shots/report-2.webp" alt="Second page: every step of the calculation and the rules applied" loading="lazy" width="1000" height="1413"><figcaption>Second page: every step of the calculation and the rules applied</figcaption></figure>
     </div>
   </div>
 </section>
@@ -217,7 +219,7 @@
 
 <section style="padding-bottom:clamp(56px,8vw,96px)">
   <div class="wrap">
-    <a class="next" href="legal-automation.html">
+    <a class="next p-notices" href="legal-automation.html">
       <div><small>Next project</small><strong>Court notices and case tracking, without checking the portal</strong></div>
       <span class="go"><svg class="ico flip" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg></span>
     </a>
