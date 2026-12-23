@@ -603,3 +603,11 @@ html[lang="fa"] .svc h3{line-height:1.6}
 html[dir="rtl"] .pcard .cover.pic .desk{object-position:top left}
 @media (max-width:900px){.pcard .flow ol{max-width:500px}.paper{padding:18px 20px 22px}}
 @media (max-width:520px){.status{margin-inline-start:0;flex-basis:100%}}
+
+/* longer project names */
+.pindex a{font-size:15px;line-height:1.5}
+.ptop{flex-wrap:nowrap;align-items:flex-start}
+.ptop b{font-size:17px;line-height:1.5;padding-top:5px;text-wrap:balance}
+.status{white-space:nowrap;padding-top:7px}
+@media (max-width:1240px){.ptop{flex-wrap:wrap}.ptop b{flex:1 1 60%}.status{margin-inline-start:0;flex-basis:100%;padding-top:0}}
+@media (max-width:900px){.pindex a{font-size:13.5px}}
