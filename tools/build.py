@@ -9,7 +9,7 @@ In src/*.html:
   @assets/  @other                                             asset folder / same page in the other language
 Screenshots and the demo video are listed in src/shots.json.
 """
-import json, re
+import hashlib, json, re
 from html import escape
 from pathlib import Path
 
@@ -89,6 +89,9 @@ def build(page, lang):
     up = "../" * page.count("/")
     other = up + ("fa/" + page if lang == "en" else "../" + page)
     html = html.replace("@assets/", "../" * depth + "assets/").replace("@other", other)
+    for name in ("site.css", "site.js"):  # a new address after each change, so browsers never mix old and new files
+        v = hashlib.sha1((ROOT / "assets" / name).read_bytes()).hexdigest()[:8]
+        html = html.replace(f'assets/{name}"', f'assets/{name}?v={v}"')
     left = re.search(r"data-lang=|\{\{|@assets|@other", html)
     assert not left, (page, lang, html[left.start() - 80:left.end() + 80])
     dest = ROOT / ("fa" if lang == "fa" else "") / page
